@@ -933,6 +933,13 @@ class GridMap2D(VGroup):
     def apply_map_transform(self, scale: float, shift: np.ndarray) -> None:
         self.scale(scale).shift(shift)
         self.markers.scale(scale).shift(shift)
+        self.sync_markers_to_tiles()
+
+    def sync_markers_to_tiles(self) -> None:
+        """把起点/终点标记重新钉到当前格子中心（布局缩放后调用）。"""
+        self.markers.submobjects.clear()
+        self._add_marker_at_tile(self.start, C_START, "起点")
+        self._add_marker_at_tile(self.goal, C_GOAL, "终点")
 
     def _highlight_endpoint_tile(self, ij: tuple[int, int], color: str) -> None:
         if ij not in self.tiles:
@@ -944,25 +951,52 @@ class GridMap2D(VGroup):
         )
 
     def _add_marker(self, ij: tuple[int, int], color: str, label: str) -> None:
+        """初始构造：用网格坐标。"""
         pos = _ij_to_xy(*ij)
-        ring = Circle(radius=CELL_2D * 0.44, color=ManimColor(color), stroke_width=3.5)
-        ring.set_fill(ManimColor(color), opacity=0.18)
+        self._push_marker(pos, color, label)
+
+    def _add_marker_at_tile(self, ij: tuple[int, int], color: str, label: str) -> None:
+        """布局后：用格子实际中心。"""
+        if ij not in self.tiles:
+            return
+        self._push_marker(self.tiles[ij].get_center(), color, label)
+
+    def _push_marker(self, pos: np.ndarray, color: str, label: str) -> None:
+        # 环按当前格子宽度估算；无 tile 时回退 CELL_2D
+        tile_w = CELL_2D * (1 - CELL_GAP)
+        for t in self.tiles.values():
+            tile_w = t.width
+            break
+        # 若 pos 对应某格，用该格宽度
+        for tile in self.tiles.values():
+            if np.linalg.norm(tile.get_center() - pos) < 1e-3:
+                tile_w = tile.width
+                break
+        ring = Circle(radius=tile_w * 0.36, color=ManimColor(color), stroke_width=2.6)
+        ring.set_fill(ManimColor(color), opacity=0.10)
         ring.move_to(pos)
-        dot = Dot(pos, radius=0.13, color=ManimColor(color))
-        dot.set_stroke(WHITE, width=1.5, opacity=0.9)
+        # 小圆点靠下，给 g/h/f 文字留空
+        dot = Dot(pos + DOWN * tile_w * 0.12, radius=tile_w * 0.10, color=ManimColor(color))
+        dot.set_stroke(WHITE, width=1.0, opacity=0.85)
+        tag = Text(label, font=UI_FONT, font_size=13, color=BLACK)
+        tag.set_fill(BLACK, opacity=1)
+        tag.set_stroke(width=0, opacity=0)
         tag_bg = RoundedRectangle(
-            width=0.62,
-            height=0.28,
-            corner_radius=0.06,
+            width=max(tag.width + 0.16, 0.52),
+            height=max(tag.height + 0.08, 0.24),
+            corner_radius=0.05,
             fill_color=ManimColor(color),
-            fill_opacity=0.92,
+            fill_opacity=0.95,
             stroke_width=0,
         )
-        tag_bg.move_to(pos + UP * 0.42)
-        tag = Text(label, font=UI_FONT, font_size=15, color=BLACK, weight=BOLD)
-        tag.move_to(tag_bg)
+        # 标签略抬高，减少与邻格数值抢同一像素；层级仍压在格内字之上
+        tag_bg.next_to(ring, UP, buff=0.06)
+        tag_bg.set_x(ring.get_center()[0])
+        tag.move_to(tag_bg.get_center())
+        z = max(Z_MARKERS, 40)
         for m in (ring, dot, tag_bg, tag):
-            m.set_z_index(Z_MARKERS)
+            m.set_z_index(z)
+        self.markers.set_z_index(z)
         self.markers.add(ring, dot, tag_bg, tag)
 
     def reset_tiles(self) -> None:

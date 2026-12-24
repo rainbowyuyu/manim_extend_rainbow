@@ -1,11 +1,12 @@
 # rainbow_yu — CS2 C4 成片：目录与章节标题卡
-"""TOC + 冲击波 / 搜索 / 预烘焙 标题卡。
+"""TOC + 冲击波 / 搜索 / 预烘焙 / 分步代码 标题卡。
 
 Usage:
     python -m manim -qh video_project/cs2_c4/manim/titles.py ContentsPageScene
     python -m manim -qh video_project/cs2_c4/manim/titles.py ShockwaveTitleScene
     python -m manim -qh video_project/cs2_c4/manim/titles.py PathfindingTitleScene
     python -m manim -qh video_project/cs2_c4/manim/titles.py PrebakeTitleScene
+    python -m manim -qh video_project/cs2_c4/manim/titles.py AlgoCodeTitleScene
 """
 
 from __future__ import annotations
@@ -22,10 +23,13 @@ __all__ = (
     "ShockwaveTitleScene",
     "PathfindingTitleScene",
     "PrebakeTitleScene",
+    "AlgoCodeTitleScene",
     "TitleCardResult",
     "PrebakeTitleCardResult",
+    "AlgoCodeTitleCardResult",
     "play_pathfinding_title_card",
     "play_prebake_title_card",
+    "play_algo_code_title_card",
 )
 
 
@@ -43,7 +47,7 @@ MODULES: tuple[tuple[str, str, str], ...] = (
     ("01", "冲击波算法", "旧球穿墙 vs 路径波前 · 3D 对比演示"),
     ("02", "搜索算法拓展", "欧氏 · BFS · Dijkstra · A* · 贪心"),
     ("03", "预烘焙算法", "编译一次 Dijkstra · 运行时 O(1) 查表"),
-    ("04", "分布代码解析", "gameinfo 管线 · vdata · 运行时伪代码"),
+    ("04", "分步代码解析", "BFS · A* · O(1) 查表 · 代码步进联动"),
 )
 
 
@@ -1309,6 +1313,37 @@ def _play_glyph_build(scene: Scene, glyph: Mobject, *, key: str = "", run_time: 
         flash.set_opacity(1)
         o1.set_opacity(1)
         scene.play(FadeIn(flash, scale=0.9), FadeIn(o1, shift=UP * 0.05), run_time=0.28)
+    elif key == "code_bfs" and len(glyph) >= 3:
+        bracket, chips, hl = glyph[0], glyph[1], glyph[2]
+        bracket.set_opacity(1)
+        scene.play(FadeIn(bracket, shift=LEFT * 0.06), run_time=0.16)
+        for c in chips:
+            _show_stroke(c)
+        scene.play(
+            LaggedStart(*[FadeIn(c, scale=0.9) for c in chips], lag_ratio=0.15),
+            run_time=0.35,
+            rate_func=ease,
+        )
+        hl.set_opacity(1)
+        scene.play(Create(hl), run_time=0.22)
+    elif key == "code_astar":
+        for p in parts:
+            if isinstance(p, Text) or id(p) in _text_family_ids(glyph):
+                p.set_opacity(1)
+            else:
+                _show_stroke(p)
+        scene.play(
+            LaggedStart(*[FadeIn(p, scale=0.92) for p in parts], lag_ratio=0.08),
+            run_time=0.45,
+            rate_func=ease,
+        )
+    elif key == "code_lookup" and len(glyph) >= 3:
+        cells, cursor, o1 = glyph[0], glyph[1], glyph[2]
+        _show_stroke(cells)
+        scene.play(FadeIn(cells), run_time=0.22, rate_func=ease)
+        cursor.set_opacity(1)
+        o1.set_opacity(1)
+        scene.play(Create(cursor), FadeIn(o1, shift=UP * 0.05), run_time=0.28)
     else:
         anims = []
         skip = _text_family_ids(glyph)
@@ -1643,3 +1678,491 @@ class PrebakeTitleScene(Scene):
     def construct(self):
         self.camera.background_color = ManimColor(C_BG)
         play_prebake_title_card(self, hold_tail=1.4)
+
+
+# ── 分步代码解析标题 ────────────────────────────────────────
+
+C_CODE = "#38bdf8"
+C_CODE_BFS = "#2dd4bf"
+C_CODE_ASTAR = "#a78bfa"
+C_CODE_LOOKUP = "#3de0c8"
+C_CODE_PANEL = "#0c121c"
+# Monokai 风格 token 色（开场代码窗）
+C_KW = "#ff79c6"       # def / while
+C_FN = "#50fa7b"       # 函数名
+C_ID = "#f1f5ff"       # 标识符
+C_BI = "#8be9fd"       # 内置 / 方法
+C_OP = "#ffb86c"       # =
+C_PU = "#a8b4c8"       # 标点
+
+
+def _outline_rect(w: float, h: float, color, *, r: float = 0.06, sw: float = 2.0) -> RoundedRectangle:
+    """纯描边块：禁止黑填充，避免 set_opacity 后变黑底。"""
+    return RoundedRectangle(
+        width=w, height=h, corner_radius=r,
+        fill_opacity=0, stroke_color=ManimColor(color), stroke_width=sw,
+    )
+
+
+def _glyph_code_bfs() -> VGroup:
+    chips = VGroup(*[
+        _outline_rect(0.44, 0.30, col)
+        for col in ("#facc15", C_CODE_BFS, "#818cf8")
+    ]).arrange(RIGHT, buff=0.08)
+    q = Text("q", font="Consolas", font_size=22, color="#5eead4", weight=BOLD)
+    q.next_to(chips, LEFT, buff=0.10)
+    hl = SurroundingRectangle(chips[0], color="#facc15", buff=0.05, stroke_width=2.4, fill_opacity=0)
+    g = VGroup(q, chips, hl)
+    g.set_z_index(6)
+    return g
+
+
+def _glyph_code_astar() -> VGroup:
+    f_box = _outline_rect(0.42, 0.34, "#fde68a")
+    g_box = _outline_rect(0.42, 0.34, C_CODE_BFS)
+    # 文字必须用高对比亮色；勿依赖 C_SUB（暗底上易被读成黑）
+    f_lab = Text("f", font="Consolas", font_size=18, color="#fde68a", weight=BOLD).move_to(f_box)
+    g_lab = Text("g", font="Consolas", font_size=18, color="#5eead4", weight=BOLD).move_to(g_box)
+    eq = Text("=", font="Consolas", font_size=20, color=C_TITLE, weight=BOLD)
+    plus = Text("+", font="Consolas", font_size=20, color=C_TITLE, weight=BOLD)
+    h_lab = Text("h", font="Consolas", font_size=20, color="#c4b5fd", weight=BOLD)
+    for t in (f_lab, g_lab, eq, plus, h_lab):
+        t.set_fill(t.get_color(), opacity=1)
+        t.set_stroke(width=0, opacity=0)
+    row = VGroup(VGroup(f_box, f_lab), eq, VGroup(g_box, g_lab), plus, h_lab).arrange(RIGHT, buff=0.07)
+    row.set_z_index(6)
+    return row
+
+
+def _glyph_code_lookup() -> VGroup:
+    """紧凑 2×3 表 + 高亮格，O(1) 叠在右下角，不压标题区。"""
+    cells = VGroup()
+    for i in range(6):
+        cell = Square(
+            side_length=0.26,
+            stroke_color=C_CODE_LOOKUP,
+            stroke_width=1.8,
+            fill_opacity=0,
+        )
+        cells.add(cell)
+    cells.arrange_in_grid(2, 3, buff=0.05)
+    # 高亮一格：只加描边，不叠额外大框以免错位
+    cells[1].set_stroke(color="#facc15", width=2.8)
+    badge = Text("O(1)", font="Consolas", font_size=15, color="#5eead4", weight=BOLD)
+    badge.next_to(cells, RIGHT, buff=0.10)
+    badge.align_to(cells, DOWN)
+    g = VGroup(cells, badge)
+    g.set_z_index(6)
+    return g
+
+
+def _prep_code_glyph(glyph: Mobject) -> None:
+    """图标预置：只藏描边/文字填充透明度，禁止整组 set_opacity（会染黑字）。"""
+    skip = _text_family_ids(glyph)
+    for p in glyph.family_members_with_points():
+        if id(p) in skip or isinstance(p, Text):
+            continue
+        p.set_fill(opacity=0)
+        p.set_stroke(opacity=0)
+    for t in glyph.get_family():
+        if isinstance(t, Text):
+            col = t.get_color()
+            t.set_color(col)
+            t.set_fill(col, opacity=0)
+            t.set_stroke(opacity=0)
+
+
+def _force_card_text_white(card: VGroup) -> None:
+    """预览卡标题/说明强制亮色，防止动画后变黑。"""
+    card.title_m.set_color(C_TITLE)
+    card.title_m.set_fill(C_TITLE, opacity=1)
+    card.title_m.set_stroke(width=0, opacity=0)
+    for line in card.body_m:
+        line.set_color("#e2e8f0")
+        line.set_fill("#e2e8f0", opacity=1)
+        line.set_stroke(width=0, opacity=0)
+
+
+def _play_code_glyph(scene: Scene, glyph: Mobject, *, key: str) -> None:
+    """三段卡图标入场：绝不对几何 set_opacity(1) 连带黑底。"""
+    scene.bring_to_front(glyph)
+    skip = _text_family_ids(glyph)
+
+    def _show_shape(p: Mobject) -> None:
+        p.set_fill(opacity=0)
+        p.set_stroke(opacity=1)
+        # 不用 set_opacity，避免填色被拉满成黑块
+
+    if key == "code_bfs" and len(glyph) >= 3:
+        q, chips, hl = glyph[0], glyph[1], glyph[2]
+        scene.play(
+            q.animate.set_fill("#5eead4", opacity=1).set_color("#5eead4"),
+            run_time=0.2,
+            rate_func=EASE,
+        )
+        for c in chips:
+            _show_shape(c)
+        scene.play(
+            LaggedStart(*[c.animate.set_stroke(opacity=1) for c in chips], lag_ratio=0.14),
+            run_time=0.4,
+            rate_func=EASE,
+        )
+        _show_shape(hl)
+        scene.play(Create(hl), run_time=0.28, rate_func=EASE)
+    elif key == "code_astar" and len(glyph) >= 5:
+        # VGroup(VGroup(f_box, f_lab), eq, VGroup(g_box, g_lab), plus, h_lab)
+        fg, eq, gg, plus, h_lab = glyph[0], glyph[1], glyph[2], glyph[3], glyph[4]
+        f_box, f_lab = fg[0], fg[1]
+        g_box, g_lab = gg[0], gg[1]
+        _show_shape(f_box)
+        _show_shape(g_box)
+        scene.play(
+            f_box.animate.set_stroke(opacity=1),
+            g_box.animate.set_stroke(opacity=1),
+            f_lab.animate.set_color("#fde68a").set_fill("#fde68a", opacity=1),
+            eq.animate.set_color(C_TITLE).set_fill(C_TITLE, opacity=1),
+            g_lab.animate.set_color("#5eead4").set_fill("#5eead4", opacity=1),
+            plus.animate.set_color(C_TITLE).set_fill(C_TITLE, opacity=1),
+            h_lab.animate.set_color("#c4b5fd").set_fill("#c4b5fd", opacity=1),
+            run_time=0.5,
+            rate_func=EASE,
+        )
+        # 再钉一次，防止 animate 链丢色
+        f_lab.set_color("#fde68a").set_fill("#fde68a", opacity=1)
+        g_lab.set_color("#5eead4").set_fill("#5eead4", opacity=1)
+        eq.set_color(C_TITLE).set_fill(C_TITLE, opacity=1)
+        plus.set_color(C_TITLE).set_fill(C_TITLE, opacity=1)
+        h_lab.set_color("#c4b5fd").set_fill("#c4b5fd", opacity=1)
+    elif key == "code_lookup" and len(glyph) >= 2:
+        cells, badge = glyph[0], glyph[1]
+        for c in cells:
+            _show_shape(c)
+        scene.play(
+            LaggedStart(*[c.animate.set_stroke(opacity=1) for c in cells], lag_ratio=0.06),
+            run_time=0.4,
+            rate_func=EASE,
+        )
+        scene.play(
+            badge.animate.set_fill("#5eead4", opacity=1).set_color("#5eead4"),
+            run_time=0.22,
+            rate_func=EASE,
+        )
+    else:
+        anims = []
+        for p in glyph.family_members_with_points():
+            if id(p) in skip or isinstance(p, Text):
+                col = p.get_color()
+                anims.append(p.animate.set_fill(col, opacity=1))
+            else:
+                _show_shape(p)
+                anims.append(p.animate.set_stroke(opacity=1))
+        scene.play(LaggedStart(*anims, lag_ratio=0.06), run_time=0.35, rate_func=EASE)
+
+    # 收尾：几何透明填充，文字保持原色置顶
+    for p in glyph.family_members_with_points():
+        if id(p) in skip or isinstance(p, Text):
+            continue
+        p.set_fill(opacity=0)
+        p.set_stroke(opacity=1)
+    for t in glyph.get_family():
+        if isinstance(t, Text):
+            col = t.get_color()
+            t.set_color(col)
+            t.set_fill(col, opacity=1)
+            t.set_z_index(8)
+    scene.bring_to_front(glyph)
+
+
+@dataclass
+class AlgoCodeTitleCardResult:
+    """标题卡结束后仍保留 / 待淡出的物件。"""
+
+    title: Mobject
+    underline: Mobject
+    fade_group: VGroup
+    grid: VGroup
+
+
+def play_algo_code_title_card(scene: Scene, *, hold_tail: float = 0.85) -> AlgoCodeTitleCardResult:
+    """播放开场标题 + 三段代码演示总览。返回可衔接到讲解段的 chrome。"""
+    # 与目录页同款偏亮软网格（勿对整组 set_opacity，否则 stroke_opacity 被冲掉）
+    grid = VGroup()
+    for x in np.arange(-7.2, 7.3, 0.75):
+        op = 0.22 if abs(x) < 0.01 else 0.12
+        grid.add(
+            Line([x, -4, 0], [x, 4, 0], stroke_color="#d8e0ec", stroke_width=1.0, stroke_opacity=op)
+        )
+    for y in np.arange(-4.0, 4.1, 0.75):
+        op = 0.22 if abs(y) < 0.01 else 0.12
+        grid.add(
+            Line([-7.2, y, 0], [7.2, y, 0], stroke_color="#d8e0ec", stroke_width=1.0, stroke_opacity=op)
+        )
+    scene.add(grid)
+
+    # ── 开场：Code 高亮滑动 → ReplacementTransform 成标题（不缩放）──
+    code_src = (
+        "def bfs(grid, start, goal):\n"
+        "    q = deque([start])\n"
+        "    while q:\n"
+        "        u = q.popleft()"
+    )
+    code = Code(
+        code_string=code_src,
+        language="python",
+        formatter_style="monokai",
+        add_line_numbers=False,
+        background="rectangle",
+        background_config={
+            "fill_color": C_CODE_PANEL,
+            "fill_opacity": 0.97,
+            "stroke_color": "#2a3a55",
+            "stroke_width": 1.6,
+            "buff": 0.28,
+        },
+        paragraph_config={"font": "Consolas", "font_size": 22},
+    )
+    code.move_to(ORIGIN + DOWN * 0.15)
+    tip = Line(
+        ORIGIN, DOWN * (code.background.height - 0.22),
+        stroke_color=C_CODE, stroke_width=5.0,
+    )
+    tip.move_to(code.background.get_left() + RIGHT * 0.14)
+    lines = code.code_lines
+
+    def _hl_for(line: Mobject, color: str) -> SurroundingRectangle:
+        return SurroundingRectangle(
+            line, color=color, buff=0.06, stroke_width=2.6,
+            fill_color=color, fill_opacity=0.12,
+        )
+
+    hl = _hl_for(lines[0], C_CODE)
+
+    scene.play(FadeIn(code, shift=UP * 0.28), run_time=0.6, rate_func=EASE)
+    scene.play(Create(tip), run_time=0.28, rate_func=EASE)
+    scene.play(FadeIn(hl), run_time=0.28, rate_func=EASE)
+    hl_colors = (C_CODE, C_CODE_BFS, C_CODE_ASTAR, C_CODE_LOOKUP)
+    for idx in (1, 2, 3):
+        scene.play(
+            Transform(hl, _hl_for(lines[idx], hl_colors[idx])),
+            run_time=0.38,
+            rate_func=EASE,
+        )
+    scene.wait(0.12)
+
+    badge = Text("04", font="Consolas", font_size=18, color=C_CODE)
+    title = Text("分步代码解析", font=UI_FONT, font_size=50, color=C_TITLE)
+    title.set_color_by_gradient(C_CODE, C_CODE_BFS, C_CODE_ASTAR)
+    underline = Line(LEFT, RIGHT, stroke_color=C_CODE, stroke_width=2.6)
+    underline.set_width(title.width * 0.9)
+    en = Text("CODESTEP · BFS · A* · O(1) LOOKUP", font="Consolas", font_size=14, color=C_MUTED)
+    # 标题先落到画面中心，供 Transform 目标使用
+    title.move_to(ORIGIN)
+    underline.next_to(title, DOWN, buff=0.22)
+    badge.next_to(title, UP, buff=0.22)
+    en.next_to(underline, DOWN, buff=0.18)
+
+    # 代码 → 标题：Transform，禁止 scale
+    scene.play(
+        FadeOut(hl),
+        FadeOut(tip),
+        ReplacementTransform(code, title),
+        run_time=1.05,
+        rate_func=EASE,
+    )
+    scene.play(
+        FadeIn(badge, shift=DOWN * 0.1),
+        Create(underline),
+        FadeIn(en, shift=UP * 0.06),
+        run_time=0.75,
+        rate_func=EASE,
+    )
+    scene.wait(0.3)
+
+    title_ul = Text("分步代码解析", font=UI_FONT, font_size=26, color=C_TITLE)
+    title_ul.set_color_by_gradient(C_CODE, C_CODE_BFS)
+    title_ul.to_corner(UL, buff=0.42)
+    line_ul = Line(ORIGIN, RIGHT * 2.35, stroke_color=C_CODE, stroke_width=2.2)
+    line_ul.next_to(title_ul, DOWN, buff=0.12).align_to(title_ul, LEFT)
+
+    scene.play(
+        FadeOut(badge, shift=UP * 0.1),
+        FadeOut(en, shift=DOWN * 0.08),
+        Transform(title, title_ul),
+        Transform(underline, line_ul),
+        run_time=0.85,
+        rate_func=EASE,
+    )
+
+    lead = Text(
+        "把算法落回真正可跑的代码 — 左代码步进，右地图 / 结构联动。",
+        font=UI_FONT,
+        font_size=22,
+        color=C_TITLE,
+    )
+    lead_sub = Text(
+        "BFS · A* · 预烘焙 O(1) 查表 — 先建立三段总览，后面逐段拆开。",
+        font=UI_FONT,
+        font_size=16,
+        color="#c8d4e6",
+    )
+    lead_block = VGroup(lead, lead_sub).arrange(DOWN, buff=0.14, aligned_edge=LEFT)
+    lead_block.next_to(VGroup(title, underline), DOWN, buff=0.36).align_to(title, LEFT)
+    if lead_block.get_right()[0] > 6.4:
+        lead.set_width(11.5)
+        lead_sub.set_width(11.5)
+        lead_block.arrange(DOWN, buff=0.14, aligned_edge=LEFT)
+        lead_block.next_to(VGroup(title, underline), DOWN, buff=0.36).align_to(title, LEFT)
+
+    scene.play(FadeIn(lead, shift=UP * 0.1), run_time=0.45, rate_func=EASE)
+    scene.wait(0.15)
+    scene.play(FadeIn(lead_sub, shift=UP * 0.08), run_time=0.36, rate_func=EASE)
+    scene.wait(0.2)
+
+    section = Text("三段演示 · 总览", font=UI_FONT, font_size=18, color=C_MUTED)
+    section.next_to(lead_block, DOWN, buff=0.28).align_to(lead_block, LEFT)
+
+    cards = VGroup(
+        _stage_card(
+            "BFS 实际代码",
+            ["FIFO 队列", "格内 g · 扫过残影"],
+            C_CODE_BFS,
+            _glyph_code_bfs(),
+            key="code_bfs",
+        ),
+        _stage_card(
+            "A* 实际代码",
+            ["最小堆 open", "格内只标 f"],
+            C_CODE_ASTAR,
+            _glyph_code_astar(),
+            key="code_astar",
+        ),
+        _stage_card(
+            "O(1) 查表",
+            ["power / arrival", "运行时预览 HP"],
+            C_CODE_LOOKUP,
+            _glyph_code_lookup(),
+            key="code_lookup",
+        ),
+    ).arrange(RIGHT, buff=0.36)
+
+    for card in cards:
+        _force_card_text_white(card)
+
+    bar_y = cards[0].bar.get_center()[1]
+    for card in cards:
+        dy = bar_y - card.bar.get_center()[1]
+        card.bar.shift(UP * dy)
+        card.title_m.shift(UP * dy)
+        card.body_m.shift(UP * dy)
+
+    top_y = section.get_bottom()[1] - 0.22
+    bot_y = -3.45
+    cards.move_to([0, (top_y + bot_y) / 2, 0])
+
+    bar_y = cards[0].bar.get_center()[1]
+    for card in cards:
+        dy = bar_y - card.bar.get_center()[1]
+        card.bar.shift(UP * dy)
+        card.title_m.shift(UP * dy)
+        card.body_m.shift(UP * dy)
+
+    arrows = VGroup()
+    for i in range(len(cards) - 1):
+        a = Arrow(
+            cards[i].get_right() + RIGHT * 0.02,
+            cards[i + 1].get_left() + LEFT * 0.02,
+            buff=0.02,
+            stroke_width=1.6,
+            color="#3d4f68",
+            max_tip_length_to_length_ratio=0.35,
+            tip_length=0.1,
+        )
+        a.set_opacity(0.85)
+        arrows.add(a)
+
+    scene.play(FadeIn(section, shift=UP * 0.06), run_time=0.28, rate_func=EASE)
+
+    # 预藏：只改 fill/stroke 透明度，绝不对 Text 用 set_opacity（会变黑）
+    for card in cards:
+        card.bar.set_stroke(opacity=0)
+        card.title_m.set_fill(C_TITLE, opacity=0)
+        for line in card.body_m:
+            line.set_fill("#e2e8f0", opacity=0)
+        _prep_code_glyph(card.glyph)
+        card.fill.set_fill(C_PANEL, opacity=0)
+        card.fill.set_stroke(opacity=0)
+
+    for card in cards:
+        card.fill.set_stroke(color=card.accent, width=1.8, opacity=0.9)
+        scene.play(
+            card.fill.animate.set_fill(C_PANEL, opacity=0.95),
+            run_time=0.28,
+            rate_func=EASE,
+        )
+        _play_code_glyph(scene, card.glyph, key=getattr(card, "glyph_key", ""))
+        scene.play(
+            card.bar.animate.set_stroke(opacity=1),
+            card.title_m.animate.set_fill(C_TITLE, opacity=1),
+            LaggedStart(
+                *[line.animate.set_fill("#e2e8f0", opacity=1) for line in card.body_m],
+                lag_ratio=0.12,
+            ),
+            run_time=0.48,
+            rate_func=EASE,
+        )
+        _force_card_text_white(card)
+        scene.bring_to_front(card.glyph)
+        scene.bring_to_front(card.title_m)
+        scene.bring_to_front(card.body_m)
+        scene.play(card.fill.animate.set_stroke(width=3.0), run_time=0.14, rate_func=EASE)
+        scene.play(card.fill.animate.set_stroke(width=1.8), run_time=0.12, rate_func=EASE)
+
+    for card in cards:
+        card.fill.set_fill(C_PANEL, opacity=0.95)
+        card.fill.set_stroke(color=card.accent, width=1.8, opacity=0.9)
+        skip = _text_family_ids(card.glyph)
+        for p in card.glyph.family_members_with_points():
+            if id(p) in skip or isinstance(p, Text):
+                continue
+            p.set_fill(opacity=0)
+            p.set_stroke(opacity=1)
+        for t in card.glyph.get_family():
+            if isinstance(t, Text):
+                col = t.get_color()
+                t.set_color(col)
+                t.set_fill(col, opacity=1)
+                t.set_z_index(8)
+        if getattr(card, "glyph_key", "") == "code_bfs":
+            q = card.glyph[0]
+            q.set_color("#5eead4")
+            q.set_fill("#5eead4", opacity=1)
+        if getattr(card, "glyph_key", "") == "code_astar" and len(card.glyph) >= 5:
+            fg, eq, gg, plus, h_lab = (
+                card.glyph[0], card.glyph[1], card.glyph[2], card.glyph[3], card.glyph[4],
+            )
+            fg[1].set_color("#fde68a").set_fill("#fde68a", opacity=1)
+            gg[1].set_color("#5eead4").set_fill("#5eead4", opacity=1)
+            eq.set_color(C_TITLE).set_fill(C_TITLE, opacity=1)
+            plus.set_color(C_TITLE).set_fill(C_TITLE, opacity=1)
+            h_lab.set_color("#c4b5fd").set_fill("#c4b5fd", opacity=1)
+        _force_card_text_white(card)
+        scene.bring_to_front(card.glyph)
+        scene.bring_to_front(card.title_m)
+        scene.bring_to_front(card.body_m)
+
+    scene.play(
+        LaggedStart(*[FadeIn(a) for a in arrows], lag_ratio=0.12),
+        run_time=0.38,
+    )
+    scene.wait(hold_tail)
+
+    fade_group = VGroup(lead, lead_sub, section, cards, arrows)
+    return AlgoCodeTitleCardResult(title=title, underline=underline, fade_group=fade_group, grid=grid)
+
+
+class AlgoCodeTitleScene(Scene):
+    """分步代码解析 · 标题卡（文主图辅，风格对齐 02/03 title）。"""
+
+    def construct(self):
+        self.camera.background_color = ManimColor(C_BG)
+        play_algo_code_title_card(self, hold_tail=1.4)

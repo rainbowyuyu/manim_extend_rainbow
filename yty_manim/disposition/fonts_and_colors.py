@@ -119,17 +119,61 @@ typedict = {
 # ── CS2 / 冲击波 / 预烘焙相关默认颜色与布局参数 ───────────────
 
 def safe_ui_font() -> str:
-    """优先选用系统可用的中文 UI 字体。"""
+    """优先选用系统可用的中文 UI 字体。
+
+    注意：部分 Manim 版本没有 ``manim.utils.fonts``，不能只依赖它，
+    否则会静默回退到 ``Sans``，中文标签会乱码（字形错位）。
+    """
+    import os
+    from pathlib import Path
+
+    candidates = (
+        "Microsoft YaHei",
+        "Microsoft YaHei UI",
+        "Noto Sans SC",
+        "Noto Sans CJK SC",
+        "Source Han Sans SC",
+        "SimHei",
+        "DengXian",
+        *text_font,
+    )
+
+    # 1) Manim 字体表（若存在）
     try:
-        from manim.utils.fonts import get_available_fonts
+        from manim.utils.fonts import get_available_fonts  # type: ignore
 
         available = set(get_available_fonts())
-        for name in ("Microsoft YaHei", "SimHei", "Noto Sans CJK SC", *text_font, "Sans"):
+        for name in candidates:
             if name in available:
                 return name
     except Exception:
         pass
-    return "Sans"
+
+    # 2) Windows Fonts 目录（按文件是否存在）
+    windir = Path(os.environ.get("WINDIR", r"C:\Windows")) / "Fonts"
+    file_map = {
+        "Microsoft YaHei": ("msyh.ttc", "msyh.ttf"),
+        "Microsoft YaHei UI": ("msyh.ttc", "msyhl.ttc"),
+        "SimHei": ("simhei.ttf",),
+        "DengXian": ("Deng.ttf", "Dengb.ttf"),
+        "Noto Sans SC": ("NotoSansSC-Regular.otf", "NotoSansCJKsc-Regular.otf"),
+    }
+    for name, files in file_map.items():
+        if any((windir / f).exists() for f in files):
+            return name
+
+    # 3) matplotlib 字体名
+    try:
+        import matplotlib.font_manager as fm
+
+        names = {f.name for f in fm.fontManager.ttflist}
+        for name in candidates:
+            if name in names:
+                return name
+    except Exception:
+        pass
+
+    return "Microsoft YaHei"
 
 
 UI_FONT = safe_ui_font()
