@@ -1,0 +1,807 @@
+{
+  "denoiser": "gpu",
+  "exposure": {
+    "clipped": 0.000982590663580247,
+    "coverage": 1.0,
+    "frames": 1,
+    "mean": 0.3032459121664621,
+    "near_black": 0.0,
+    "worst_clipped": {
+      "frame": 0,
+      "share": 0.000982590663580247
+    },
+    "worst_near_black": {
+      "frame": 0,
+      "share": 0.0
+    }
+  },
+  "fps": 24,
+  "frames": [
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.000982590663580247,
+        "coverage": 1.0,
+        "mean": 0.3032459121664621,
+        "near_black": 0.0
+      },
+      "index": 60,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.5
+    }
+  ],
+  "object_ids": [
+    {
+      "gltf_node_index": 0,
+      "gltf_node_name": "Mount - inner light trap",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 1
+    },
+    {
+      "gltf_node_index": 1,
+      "gltf_node_name": "Mount lug",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 2
+    },
+    {
+      "gltf_node_index": 2,
+      "gltf_node_name": "Mount lug.001",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 3
+    },
+    {
+      "gltf_node_index": 3,
+      "gltf_node_name": "Mount lug.002",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 4
+    },
+    {
+      "gltf_node_index": 4,
+      "gltf_node_name": "Mount lug.003",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 5
+    },
+    {
+      "gltf_node_index": 5,
+      "gltf_node_name": "Mount lug.004",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 6
+    },
+    {
+      "gltf_node_index": 6,
+      "gltf_node_name": "Mount lug.005",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 7
+    },
+    {
+      "gltf_node_index": 7,
+      "gltf_node_name": "Rear bayonet - base",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 8
+    },
+    {
+      "gltf_node_index": 9,
+      "gltf_node_name": "Doublet carrier",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 9
+    },
+    {
+      "gltf_node_index": 10,
+      "gltf_node_name": "Rear glass",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 10
+    },
+    {
+      "gltf_node_index": 12,
+      "gltf_node_name": "Helicoid core",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 11
+    },
+    {
+      "gltf_node_index": 13,
+      "gltf_node_name": "Turned thread 00",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 12
+    },
+    {
+      "gltf_node_index": 14,
+      "gltf_node_name": "Turned thread 01",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 13
+    },
+    {
+      "gltf_node_index": 15,
+      "gltf_node_name": "Turned thread 02",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 14
+    },
+    {
+      "gltf_node_index": 16,
+      "gltf_node_name": "Turned thread 03",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 15
+    },
+    {
+      "gltf_node_index": 17,
+      "gltf_node_name": "Turned thread 04",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 16
+    },
+    {
+      "gltf_node_index": 18,
+      "gltf_node_name": "Turned thread 05",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 17
+    },
+    {
+      "gltf_node_index": 19,
+      "gltf_node_name": "Turned thread 06",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 18
+    },
+    {
+      "gltf_node_index": 21,
+      "gltf_node_name": "Diaphragm carrier",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 19
+    },
+    {
+      "gltf_node_index": 22,
+      "gltf_node_name": "Diaphragm retainer",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 20
+    },
+    {
+      "gltf_node_index": 23,
+      "gltf_node_name": "Iris leaf 01",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 21
+    },
+    {
+      "gltf_node_index": 24,
+      "gltf_node_name": "Iris leaf 02",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 22
+    },
+    {
+      "gltf_node_index": 25,
+      "gltf_node_name": "Iris leaf 03",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 23
+    },
+    {
+      "gltf_node_index": 26,
+      "gltf_node_name": "Iris leaf 04",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 24
+    },
+    {
+      "gltf_node_index": 27,
+      "gltf_node_name": "Iris leaf 05",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 25
+    },
+    {
+      "gltf_node_index": 28,
+      "gltf_node_name": "Iris leaf 06",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 26
+    },
+    {
+      "gltf_node_index": 29,
+      "gltf_node_name": "Iris leaf 07",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 27
+    },
+    {
+      "gltf_node_index": 30,
+      "gltf_node_name": "Iris leaf 08",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 28
+    },
+    {
+      "gltf_node_index": 31,
+      "gltf_node_name": "Iris leaf 09",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 29
+    },
+    {
+      "gltf_node_index": 33,
+      "gltf_node_name": "Cemented group bezel",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 30
+    },
+    {
+      "gltf_node_index": 34,
+      "gltf_node_name": "Positive crown glass",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 31
+    },
+    {
+      "gltf_node_index": 36,
+      "gltf_node_name": "Bright barrel edge",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 32
+    },
+    {
+      "gltf_node_index": 37,
+      "gltf_node_name": "Bright barrel edge.001",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 33
+    },
+    {
+      "gltf_node_index": 38,
+      "gltf_node_name": "Scalloped focus barrel",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 34
+    },
+    {
+      "gltf_node_index": 40,
+      "gltf_node_name": "Front brass hairline",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 35
+    },
+    {
+      "gltf_node_index": 41,
+      "gltf_node_name": "Front cell",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 36
+    },
+    {
+      "gltf_node_index": 42,
+      "gltf_node_name": "Large front glass",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 37
+    },
+    {
+      "gltf_node_index": 44,
+      "gltf_node_name": "Engraved face",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 38
+    },
+    {
+      "gltf_node_index": 45,
+      "gltf_node_name": "Front face chamfer",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 39
+    },
+    {
+      "gltf_node_index": 46,
+      "gltf_node_name": "Index 00",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 40
+    },
+    {
+      "gltf_node_index": 47,
+      "gltf_node_name": "Index 01",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 41
+    },
+    {
+      "gltf_node_index": 48,
+      "gltf_node_name": "Index 02",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 42
+    },
+    {
+      "gltf_node_index": 49,
+      "gltf_node_name": "Index 03",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 43
+    },
+    {
+      "gltf_node_index": 50,
+      "gltf_node_name": "Index 04",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 44
+    },
+    {
+      "gltf_node_index": 51,
+      "gltf_node_name": "Index 05",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 45
+    },
+    {
+      "gltf_node_index": 52,
+      "gltf_node_name": "Index 06",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 46
+    },
+    {
+      "gltf_node_index": 53,
+      "gltf_node_name": "Index 07",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 47
+    },
+    {
+      "gltf_node_index": 54,
+      "gltf_node_name": "Index 08",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 48
+    },
+    {
+      "gltf_node_index": 55,
+      "gltf_node_name": "Index 09",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 49
+    },
+    {
+      "gltf_node_index": 56,
+      "gltf_node_name": "Index 10",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 50
+    },
+    {
+      "gltf_node_index": 57,
+      "gltf_node_name": "Index 11",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 51
+    },
+    {
+      "gltf_node_index": 58,
+      "gltf_node_name": "Index 12",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 52
+    },
+    {
+      "gltf_node_index": 59,
+      "gltf_node_name": "Index 13",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 53
+    },
+    {
+      "gltf_node_index": 60,
+      "gltf_node_name": "Index 14",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 54
+    },
+    {
+      "gltf_node_index": 61,
+      "gltf_node_name": "Index 15",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 55
+    },
+    {
+      "gltf_node_index": 62,
+      "gltf_node_name": "Index 16",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 56
+    },
+    {
+      "gltf_node_index": 63,
+      "gltf_node_name": "Index 17",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 57
+    },
+    {
+      "gltf_node_index": 64,
+      "gltf_node_name": "Index 18",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 58
+    },
+    {
+      "gltf_node_index": 65,
+      "gltf_node_name": "Index 19",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 59
+    },
+    {
+      "gltf_node_index": 66,
+      "gltf_node_name": "Index 20",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 60
+    },
+    {
+      "gltf_node_index": 67,
+      "gltf_node_name": "Index 21",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 61
+    },
+    {
+      "gltf_node_index": 68,
+      "gltf_node_name": "Index 22",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 62
+    },
+    {
+      "gltf_node_index": 69,
+      "gltf_node_name": "Index 23",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 63
+    },
+    {
+      "gltf_node_index": 70,
+      "gltf_node_name": "Index 24",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 64
+    },
+    {
+      "gltf_node_index": 71,
+      "gltf_node_name": "Index 25",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 65
+    },
+    {
+      "gltf_node_index": 72,
+      "gltf_node_name": "Index 26",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 66
+    },
+    {
+      "gltf_node_index": 73,
+      "gltf_node_name": "Index 27",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 67
+    },
+    {
+      "gltf_node_index": 74,
+      "gltf_node_name": "Index 28",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 68
+    },
+    {
+      "gltf_node_index": 75,
+      "gltf_node_name": "Index 29",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 69
+    },
+    {
+      "gltf_node_index": 76,
+      "gltf_node_name": "Index 30",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 70
+    },
+    {
+      "gltf_node_index": 77,
+      "gltf_node_name": "Index 31",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 71
+    },
+    {
+      "gltf_node_index": 78,
+      "gltf_node_name": "Index 32",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 72
+    },
+    {
+      "gltf_node_index": 79,
+      "gltf_node_name": "Index 33",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 73
+    },
+    {
+      "gltf_node_index": 80,
+      "gltf_node_name": "Index 34",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 74
+    },
+    {
+      "gltf_node_index": 81,
+      "gltf_node_name": "Index 35",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 75
+    },
+    {
+      "gltf_node_index": 82,
+      "gltf_node_name": "Index 36",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 76
+    },
+    {
+      "gltf_node_index": 83,
+      "gltf_node_name": "Index 37",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 77
+    },
+    {
+      "gltf_node_index": 84,
+      "gltf_node_name": "Index 38",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 78
+    },
+    {
+      "gltf_node_index": 85,
+      "gltf_node_name": "Index 39",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 79
+    },
+    {
+      "gltf_node_index": 86,
+      "gltf_node_name": "Index 40",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 80
+    },
+    {
+      "gltf_node_index": 87,
+      "gltf_node_name": "Index 41",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 81
+    },
+    {
+      "gltf_node_index": 88,
+      "gltf_node_name": "Index 42",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 82
+    },
+    {
+      "gltf_node_index": 89,
+      "gltf_node_name": "Index 43",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 83
+    },
+    {
+      "gltf_node_index": 90,
+      "gltf_node_name": "Index 44",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 84
+    },
+    {
+      "gltf_node_index": 91,
+      "gltf_node_name": "Index 45",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 85
+    },
+    {
+      "gltf_node_index": 92,
+      "gltf_node_name": "Index 46",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 86
+    },
+    {
+      "gltf_node_index": 93,
+      "gltf_node_name": "Index 47",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 87
+    },
+    {
+      "gltf_node_index": 94,
+      "gltf_node_name": "Index 48",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 88
+    },
+    {
+      "gltf_node_index": 95,
+      "gltf_node_name": "Index 49",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 89
+    },
+    {
+      "gltf_node_index": 96,
+      "gltf_node_name": "Index 50",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 90
+    },
+    {
+      "gltf_node_index": 97,
+      "gltf_node_name": "Index 51",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 91
+    },
+    {
+      "gltf_node_index": 98,
+      "gltf_node_name": "Index 52",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 92
+    },
+    {
+      "gltf_node_index": 99,
+      "gltf_node_name": "Index 53",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 93
+    },
+    {
+      "gltf_node_index": 100,
+      "gltf_node_name": "Index 54",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 94
+    },
+    {
+      "gltf_node_index": 101,
+      "gltf_node_name": "Index 55",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 95
+    },
+    {
+      "gltf_node_index": 102,
+      "gltf_node_name": "Index 56",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 96
+    },
+    {
+      "gltf_node_index": 103,
+      "gltf_node_name": "Index 57",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 97
+    },
+    {
+      "gltf_node_index": 104,
+      "gltf_node_name": "Index 58",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 98
+    },
+    {
+      "gltf_node_index": 105,
+      "gltf_node_name": "Index 59",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 99
+    },
+    {
+      "gltf_node_index": 106,
+      "gltf_node_name": "Index 60",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 100
+    },
+    {
+      "gltf_node_index": 107,
+      "gltf_node_name": "Index 61",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 101
+    },
+    {
+      "gltf_node_index": 108,
+      "gltf_node_name": "Index 62",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 102
+    },
+    {
+      "gltf_node_index": 109,
+      "gltf_node_name": "Index 63",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 103
+    },
+    {
+      "name": "ground",
+      "node_index": 1,
+      "pass_index": 104
+    }
+  ],
+  "output_display": "sRGB",
+  "output_png_depth": 8,
+  "profile": {
+    "level": 1,
+    "name": "std/final",
+    "version": 4
+  },
+  "render_settings": {
+    "adaptive": false,
+    "denoise": true,
+    "frames": 1,
+    "profile": {
+      "level": 1,
+      "name": "std/final",
+      "version": 4
+    },
+    "resolution": [
+      768,
+      432
+    ],
+    "samples": 8
+  },
+  "settings": {
+    "denoiser": {},
+    "fast_gi": {
+      "method": "ray"
+    },
+    "integrator": "raster",
+    "previs": false,
+    "probes": null,
+    "reconstruct": false,
+    "reflections": "ray",
+    "refraction": "ray",
+    "samples": 8,
+    "seed": 0,
+    "shadow_method": "ray",
+    "subsurface_method": null
+  },
+  "version": 3,
+  "warnings": []
+}

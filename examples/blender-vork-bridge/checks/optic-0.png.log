@@ -1,0 +1,6 @@
+[0s] Render: loading scene
+render: std/final; 8 samples (fixed); denoise on; 768x432; 1 frames
+[2s] Render: writing files and reports; shader jobs 0/0; driver pipelines 35/35 complete (discovered so far); done
+Rendered 1 frames in 1.858s; outputs: examples/blender-vork-bridge/checks/optic-0.png
+Sidecars: examples/blender-vork-bridge/checks\optic-0.png.meta.json, examples/blender-vork-bridge/checks\optic-0.png.timings.json
+exposure: <0.1% clipped, <0.1% near-black, mean 0.36

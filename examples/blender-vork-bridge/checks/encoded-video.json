@@ -1,0 +1,29 @@
+{
+  "axial-lens": {
+    "frames": 96,
+    "sources_fully_decoded": 2,
+    "invalid_pixels": 0,
+    "render_warnings": []
+  },
+  "rib-gallery": {
+    "frames": 96,
+    "sources_fully_decoded": 2,
+    "invalid_pixels": 0,
+    "render_warnings": []
+  },
+  "cloth-contact": {
+    "frames": 84,
+    "sources_fully_decoded": 2,
+    "invalid_pixels": 0,
+    "render_warnings": [
+      "gltf_extension"
+    ]
+  },
+  "comparison": {
+    "width": 1920,
+    "height": 616,
+    "r_frame_rate": "24/1",
+    "duration": "11.500000",
+    "nb_read_frames": "276"
+  }
+}

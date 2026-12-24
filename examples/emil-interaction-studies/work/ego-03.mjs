@@ -1,0 +1,66 @@
+const task = await taskSpace(92), page = task.page("p1");
+const where = "D:/python_project/manim_extend_rainbow/examples/emil-interaction-studies/work/";
+const fs = await import("node:fs/promises");
+const check = (ok, message) => { if (!ok) throw Error(message); };
+const sample = () => page.evaluate(() => StudyPlayer.inspect());
+await page.reload();
+await page.evaluate(async () => { await StudyPlayer.ready; StudyPlayer.seek("archive", 1.20); });
+const flying = await sample();
+await page.screenshot({path: where + "archive-revised.jpg"});
+await page.evaluate(() => StudyPlayer.seek("archive", 1.62));
+const arrived = await sample();
+check(flying.poses[1].f < .9 && arrived.poses[1].f > .98, "pocket arrival");
+await page.click("text=亲手试");
+await page.keyboard.press("2");
+const archived = await sample();
+await page.keyboard.press("z");
+const undid = await sample();
+check(archived.filed.join() === "1" && archived.poses[1].f === 1 && undid.filed.length === 0, "instant archive keys");
+await page.click("text=潮汐套印");
+await page.click("text=亲手试");
+await page.keyboard.down("Space");
+await page.waitForFunction(() => StudyPlayer.inspect().level > .25);
+await page.keyboard.press("Escape");
+await page.keyboard.up("Space");
+await page.waitForFunction(() => StudyPlayer.inspect().level === 0);
+check((await sample()).struck === null, "cancel keyboard hold");
+await page.keyboard.down("Space");
+await page.waitForFunction(() => StudyPlayer.inspect().struck !== null);
+await page.keyboard.up("Space");
+await page.keyboard.press("r");
+check((await sample()).struck === null, "reset keyboard impression");
+await page.click("text=山脊走读");
+await page.click("text=亲手试");
+const start = await sample();
+await page.keyboard.press("ArrowRight");
+const next = await sample();
+check(next.position - start.position === 210, "next station");
+let mobile, reduced;
+try {
+  await page.cdp("Emulation.setEmulatedMedia", {features: [{name: "prefers-reduced-motion", value: "reduce"}]});
+  await page.click("text=阿波罗底片");
+  const play = (await sample()).playing;
+  await page.evaluate(() => StudyPlayer.seek("archive", 1.06));
+  const p = await sample();
+  check(!play && p.poses[1].f === 1, "reduced travel");
+  reduced = {autoplay: play, photoPosition: p.poses[1].f};
+  await page.cdp("Emulation.setDeviceMetricsOverride", {width:390, height:844, deviceScaleFactor:1, mobile:true});
+  await page.waitForFunction(() => innerWidth === 390);
+  mobile = await page.evaluate(() => {
+    const elements = ["canvas", "nav", "footer", "#play", "#touch", "#reset"].map(selector => {
+      const r = document.querySelector(selector).getBoundingClientRect();
+      return {selector, x:r.x, y:r.y, w:r.width, h:r.height, right:r.right};
+    });
+    return {width:innerWidth, documentWidth:document.documentElement.scrollWidth, elements};
+  });
+  check(mobile.documentWidth === mobile.width && mobile.elements.every(e => e.x >= 0 && e.right <= mobile.width + 1), "mobile bounds");
+  await page.screenshot({path:where+"narrow-controls.jpg"});
+} finally {
+  await page.cdp("Emulation.clearDeviceMetricsOverride");
+  await page.cdp("Emulation.setEmulatedMedia", {features:[]});
+}
+await page.evaluate(() => StudyPlayer.seek("press", 4.7));
+await page.screenshot({path:where+"press-revised.jpg"});
+const receipt = {flying: flying.poses[1], arrived: arrived.poses[1], keyboard: {archive: archived.filed, undo: undid.filed, nextStation: next.position, cancelHold: true, resetPrint: true}, reduced, mobile};
+await fs.writeFile(where+"ego-final-check.json", JSON.stringify(receipt, null, 2));
+console.log(receipt);

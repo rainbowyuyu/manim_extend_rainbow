@@ -1,0 +1,27 @@
+{
+  "id": "emil-stroke-balance-v01",
+  "name": "一横之差 · 从未到末",
+  "category": "type",
+  "subcategory": "字形结构与连续形变",
+  "tags": [
+    "Emil Kowalski",
+    "口袋里的四件仪器",
+    "标题字",
+    "汉字",
+    "未末",
+    "笔画形变",
+    "直接操控",
+    "排字"
+  ],
+  "description": "拖长「未」的上横，另一横随之收短。两横等长时停一下，越过去便读成「末」。字形、标尺和右侧字义交代同一个变化。",
+  "usage": "适合识字、标题字动效和以形释义。固定其余笔画，只改变决定识读的那一个比例；把短暂停留留给观众最想比较的地方。",
+  "duration": 8.5,
+  "review_status": "pending",
+  "preview": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/out/type.mp4",
+  "poster": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/out/type.png",
+  "source_dir": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/source",
+  "code": "type.js",
+  "review": "Ego 实操拖笔画往返、键盘微调与端点切换。复看两横等长的中间态。1280 × 720、60 fps，510 帧全部解码。",
+  "notes": "打开 source/index.html#type。3.33 至 3.88 秒两横等长；直接拖上横端点也能越过这个临界。model.js 的 letter 计算两个长度，type.js 画字形与对照。",
+  "provenance": "原创画面、交互与演示编排。八音盒为原创程序音源。设计参考 emilkowalski/skills 的直接操控和动作编排；上游固定版本、Lucide 图标来源与许可见 source/README.md 及 assets/。"
+}

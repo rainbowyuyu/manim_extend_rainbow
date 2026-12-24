@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>交互小样 · Emil Kowalski</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>交互小样 <small>Emil Kowalski</small></h1>
+    <nav aria-label="切换作品">
+      <button type="button" data-scene="ridge" aria-pressed="true">山脊走读</button>
+      <button type="button" data-scene="archive" aria-pressed="false">阿波罗底片</button>
+      <button type="button" data-scene="press" aria-pressed="false">潮汐套印</button>
+    </nav>
+  </header>
+  <section class="stage" aria-label="交互画布">
+    <canvas id="film" width="1280" height="720" tabindex="0" aria-label="山脊走读"></canvas>
+  </section>
+  <footer>
+    <div class="transport">
+      <button class="icon" id="play" type="button" title="暂停演示" aria-label="暂停演示"><img src="assets/pause.svg" alt=""></button>
+      <output id="time" for="scrub">0.00 s</output>
+      <input type="range" id="scrub" min="0" max="7.5" step="0.001" value="0" aria-label="演示进度">
+    </div>
+    <div class="modes" role="group" aria-label="演示或互动">
+      <button type="button" id="demo" aria-pressed="true"><img src="assets/clapperboard.svg" alt="">看演示</button>
+      <button type="button" id="touch" aria-pressed="false"><img src="assets/mouse-pointer-2.svg" alt="">亲手试</button>
+    </div>
+    <button id="reset" class="icon" type="button" aria-label="重新开始" title="重新开始"><img src="assets/rotate-ccw.svg" alt=""></button>
+  </footer>
+  <div id="accessible" class="sr-only" aria-live="polite"></div>
+  <p id="error" role="alert" hidden></p>
+</main>
+<script src="assets/transect.js"></script><script src="motion.js"></script><script src="print.js"></script><script src="art.js"></script><script src="player.js"></script>
+</body></html>

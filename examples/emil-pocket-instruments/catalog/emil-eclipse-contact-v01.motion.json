@@ -1,0 +1,26 @@
+{
+  "id": "emil-eclipse-contact-v01",
+  "name": "追一场日全食 · 最后一线阳光",
+  "category": "visualization",
+  "subcategory": "天象与遮挡面积",
+  "tags": [
+    "Emil Kowalski",
+    "口袋里的四件仪器",
+    "日全食",
+    "几何遮挡",
+    "二维拖动",
+    "日冕",
+    "科普交互"
+  ],
+  "description": "沿两条略有偏差的方向拖月亮，太阳露出的细边、几何遮挡率和日冕随位置改变。片尾月亮完全移出日面。",
+  "usage": "适合讲视角、遮挡与临界现象。让观众自己试出全食对位置有多挑剔；把面积读数、日面和阴影交给同一位置驱动。",
+  "duration": 10,
+  "review_status": "pending",
+  "preview": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/out/eclipse.mp4",
+  "poster": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/out/eclipse.png",
+  "source_dir": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/source",
+  "code": "eclipse.js",
+  "review": "Ego 实操核对二维拖动。4.25 秒遮挡 99.1%，5.65 秒全食，9.90 秒无遮挡。1280 × 720、60 fps，600 帧全部解码。",
+  "notes": "打开 source/index.html#eclipse。拖动月亮，Shift 配合方向键可细调，空格对正。model.js 的 coverage 算相交面积，eclipse.js 将它映射到画面。几何与光效用于示意。",
+  "provenance": "原创画面、交互与演示编排。八音盒为原创程序音源。设计参考 emilkowalski/skills 的直接操控和动作编排；上游固定版本、Lucide 图标来源与许可见 source/README.md 及 assets/。"
+}

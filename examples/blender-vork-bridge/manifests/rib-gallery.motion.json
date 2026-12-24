@@ -1,0 +1,17 @@
+{
+  "id": "vork-blender-rib-gallery-v01",
+  "name": "穿进二十三榀木拱",
+  "category": "camera",
+  "subcategory": "建筑内外连续推镜",
+  "tags": ["Blender", "Vork", "GLB", "几何节点", "木廊", "建筑穿行", "肋架", "木纹"],
+  "duration": 4,
+  "description": "从廊外斜俯视拱架，随镜头下降进入廊内。木纹贴着拱弧走，越过镜头的木肋依次露出远处的开口。",
+  "usage": "需要用近景遮挡交代建筑节距时可用。调 Vork 相机和焦距能重拍同一座廊。要改变肋架密度，从原版导出时改 --ribs，然后沿用现有 Vork 镜头，比较相同跨度下的视差。",
+  "preview": "examples/blender-vork-bridge/previews/rib-gallery.mp4",
+  "poster": "examples/blender-vork-bridge/previews/rib-gallery.jpg",
+  "source_dir": "examples/blender-vork-bridge/source",
+  "code": "gallery/scene.json",
+  "provenance": "来自本地原创 Blender 案例 blender-tidal-gallery-v01。原有 35 榀几何节点生成器在 16 米跨度上求值为 23 榀，木纹由导出脚本生成，建筑资产与场景源代码可在本机工程复用。",
+  "review": "96 帧、1280 × 720、24 fps 成片已完整解码并抽帧对照。23 榀变体求值为 11,698 面，两张木纹已嵌入。原版海岸和水面可在对应 Blender 工程查看。",
+  "review_status": "pending"
+}

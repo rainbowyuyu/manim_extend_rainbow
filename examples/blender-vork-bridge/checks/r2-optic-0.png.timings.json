@@ -1,0 +1,922 @@
+{
+  "asset_decode_ms": 0.0493,
+  "backend": "Vulkan",
+  "deferred_variants": 0,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "device_ms": 444.0994,
+  "device_reused": false,
+  "device_stages_ms": [
+    [
+      "instance",
+      241.63909999999998
+    ],
+    [
+      "adapter",
+      4.015000000000001
+    ],
+    [
+      "device",
+      151.40890000000002
+    ],
+    [
+      "cache",
+      47.0243
+    ]
+  ],
+  "encoder_attach_ms": 0.0072,
+  "encoder_finish_ms": 0.0,
+  "encoder_open_ms": 0.0072,
+  "encoder_pixel_readback": null,
+  "encoder_prepare_ms": 0.0,
+  "environment_install_ms": 2.1178,
+  "first_frame_ms": 764.9988,
+  "frame_redo_ms": 0.0,
+  "frame_redos": 0,
+  "frame_start": null,
+  "frames": 1,
+  "frames_in_flight": 1,
+  "geometry_vertex_bytes": 2508768,
+  "gpu_timing_readback": true,
+  "install_ms": 396.3947,
+  "install_reused": false,
+  "invalid_pixel_count": 0,
+  "loop_wall_ms": 770.9982,
+  "material_bind_ms": 1.7666,
+  "output": [
+    "examples/blender-vork-bridge/checks/r2-optic-0.png"
+  ],
+  "pipeline_cache_input_bytes": 32615154,
+  "pipeline_cache_rejection": null,
+  "pipeline_cache_save_pending": false,
+  "pipeline_cache_saves": [
+    {
+      "bytes": 32615154,
+      "done": true,
+      "entry": "pipeline",
+      "ms": 18.831400000000002,
+      "step": "serialize"
+    }
+  ],
+  "pipeline_cache_status": "accepted",
+  "pipeline_cache_supported": true,
+  "pipeline_creation_ms": [
+    [
+      "AO per-sample horizontal reconstruction",
+      0.337
+    ],
+    [
+      "AO per-sample vertical reconstruction",
+      0.18780000000000002
+    ],
+    [
+      "GI exact consumer demand",
+      0.4486
+    ],
+    [
+      "camera dielectric occupancy",
+      0.5634
+    ],
+    [
+      "camera material classify",
+      2.5865
+    ],
+    [
+      "camera material evaluate opaque table",
+      10.579699999999999
+    ],
+    [
+      "camera material evaluate table",
+      22.201999999999998
+    ],
+    [
+      "camera material prefix",
+      0.5454
+    ],
+    [
+      "camera material scatter",
+      0.7523
+    ],
+    [
+      "camera result composition",
+      6.5373
+    ],
+    [
+      "cluster light culling",
+      0.3396
+    ],
+    [
+      "decoupled merge",
+      0.20049999999999998
+    ],
+    [
+      "decoupled transparent fragments",
+      0.998
+    ],
+    [
+      "decoupled visibility",
+      3.2242
+    ],
+    [
+      "deformation",
+      0.7513
+    ],
+    [
+      "denoise_pack",
+      0.0961
+    ],
+    [
+      "denoise_unpack",
+      0.1314
+    ],
+    [
+      "display program",
+      1.0126
+    ],
+    [
+      "environment install",
+      0.2823
+    ],
+    [
+      "exposure report",
+      0.16799999999999998
+    ],
+    [
+      "hardware reflections",
+      14.647200000000002
+    ],
+    [
+      "native TLAS placement",
+      0.24659999999999999
+    ],
+    [
+      "packed controls key=2f000000100000000",
+      1.5410000000000001
+    ],
+    [
+      "packed controls key=f000000100000000",
+      1.2705
+    ],
+    [
+      "packed opaque controls key=9000000100000000",
+      1.6509999999999998
+    ],
+    [
+      "packed opaque controls key=9000000100000002",
+      2.6656
+    ],
+    [
+      "packed opaque depth",
+      2.1686
+    ],
+    [
+      "post_source",
+      0.26870000000000005
+    ],
+    [
+      "ray-traced diffuse indirect",
+      14.8789
+    ],
+    [
+      "resolve_color",
+      0.4487
+    ],
+    [
+      "shadow containment refit",
+      0.2431
+    ],
+    [
+      "single-sample controls",
+      0.2718
+    ]
+  ],
+  "pipeline_ms": 195.66129999999998,
+  "png_workers": 1,
+  "png_write": true,
+  "ready_ms": 996.9089,
+  "render_settings": {
+    "adaptive": false,
+    "denoise": true,
+    "frames": 1,
+    "profile": {
+      "level": 1,
+      "name": "std/final",
+      "version": 4
+    },
+    "resolution": [
+      768,
+      432
+    ],
+    "samples": 8
+  },
+  "renderer_pixel_readback": true,
+  "resolution": [
+    768,
+    432
+  ],
+  "samples": [
+    {
+      "collect_wall_ms": 0.5659000000000001,
+      "cpu_finish_ms": 24.177400000000002,
+      "cpu_prepare_ms": 3.3975999999999997,
+      "cpu_submit_ms": 764.3125,
+      "cpu_thread_ms": null,
+      "denoise_filter_ms": 86.1733,
+      "denoise_pack_ms": 0.0,
+      "denoise_upload_ms": 0.0,
+      "denoise_wait_ms": 88.8599,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "encode_pipe_wait_wall_ms": -0.0,
+      "encode_push_wall_ms": 0.0,
+      "frame": 0,
+      "gpu_elapsed_ms": 750.504736,
+      "gpu_ms": 658.746784,
+      "gpu_spans_ms": [
+        [
+          "images",
+          0.0
+        ],
+        [
+          "image inputs",
+          0.0
+        ],
+        [
+          "fibre",
+          0.0
+        ],
+        [
+          "depth",
+          0.220416
+        ],
+        [
+          "visibility",
+          1.4718079999999998
+        ],
+        [
+          "shade",
+          454.70995199999993
+        ],
+        [
+          "material classify",
+          3.7179520000000004
+        ],
+        [
+          "material compose",
+          9.159872000000002
+        ],
+        [
+          "refraction",
+          0.0
+        ],
+        [
+          "forward",
+          1.4512319999999999
+        ],
+        [
+          "subsurface_diffuse",
+          0.0
+        ],
+        [
+          "subsurface_compose",
+          0.0
+        ],
+        [
+          "resolve",
+          0.15711999999999998
+        ],
+        [
+          "deform",
+          2.4900160000000002
+        ],
+        [
+          "acceleration structures",
+          0.9067200000000002
+        ],
+        [
+          "ao",
+          0.0
+        ],
+        [
+          "gi demand",
+          0.40143999999999996
+        ],
+        [
+          "gi pilots",
+          14.979391999999999
+        ],
+        [
+          "gi beauty",
+          8.541024
+        ],
+        [
+          "gi reconstruction",
+          1.070688
+        ],
+        [
+          "path camera",
+          0.0
+        ],
+        [
+          "path",
+          0.0
+        ],
+        [
+          "transparency",
+          91.50732799999999
+        ],
+        [
+          "clusters",
+          0.0704
+        ],
+        [
+          "reflections",
+          66.213856
+        ],
+        [
+          "controls",
+          0.388896
+        ],
+        [
+          "compose",
+          0.0
+        ],
+        [
+          "post_source",
+          1.2773119999999998
+        ],
+        [
+          "compositor",
+          0.0
+        ],
+        [
+          "probes",
+          0.0
+        ],
+        [
+          "exposure",
+          0.01136
+        ],
+        [
+          "reconstruction",
+          0.0
+        ]
+      ],
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "nonfinite": null,
+      "output_release_wall_ms": 0.0,
+      "path_kernel": null,
+      "sample_count": 8,
+      "terminated_medium_paths": 0,
+      "time": 0.0,
+      "timing_source": "gpu_timestamp",
+      "variants_pending": false
+    }
+  ],
+  "scene_parse_ms": 6.1942,
+  "shader_creation": [
+    {
+      "driver_ms": 128.0557,
+      "kind": "denoiser device",
+      "label": "OIDN GPU",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 2.9586,
+      "kind": "shader module",
+      "label": "per-pixel display program",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 1.0126,
+      "kind": "pipeline",
+      "label": "display program",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0425,
+      "kind": "shader module",
+      "label": "environment_filter_main",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.2823,
+      "kind": "pipeline",
+      "label": "environment install",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0318,
+      "kind": "shader module",
+      "label": "depth_main_vs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0121,
+      "kind": "shader module",
+      "label": "depth_opaque_depth_vs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0101,
+      "kind": "shader module",
+      "label": "depth_opaque_single_depth_vs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0009,
+      "kind": "shader module",
+      "label": "depth_opaque_single_depth_fs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0214,
+      "kind": "shader module",
+      "label": "depth_depth_fs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0176,
+      "kind": "shader module",
+      "label": "depth_hashed_depth_fs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.013699999999999999,
+      "kind": "shader module",
+      "label": "decoupled_visibility_vs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0785,
+      "kind": "shader module",
+      "label": "decoupled_visibility_fs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0666,
+      "kind": "shader module",
+      "label": "decoupled_visibility_single_fs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0263,
+      "kind": "shader module",
+      "label": "decoupled_visibility_masked_vs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.1172,
+      "kind": "shader module",
+      "label": "decoupled_visibility_masked_fs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0499,
+      "kind": "shader module",
+      "label": "decoupled_visibility_transparent_triangles_fs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.021500000000000002,
+      "kind": "shader module",
+      "label": "depth_shadow_vs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0396,
+      "kind": "shader module",
+      "label": "ao_blur_horizontal",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.337,
+      "kind": "pipeline",
+      "label": "AO per-sample horizontal reconstruction",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0124,
+      "kind": "shader module",
+      "label": "camera_0_1_prefix",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0379,
+      "kind": "shader module",
+      "label": "clusters_cull",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.5454,
+      "kind": "pipeline",
+      "label": "camera material prefix",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.1,
+      "kind": "shader module",
+      "label": "deform_evaluate",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.052,
+      "kind": "shader module",
+      "label": "camera_0_1_scatter",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.3396,
+      "kind": "pipeline",
+      "label": "cluster light culling",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.48000000000000004,
+      "kind": "shader module",
+      "label": "opaque_controls_generic_a0_d1",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 1.3249,
+      "kind": "shader module",
+      "label": "camera_0_1_combine",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.7513,
+      "kind": "pipeline",
+      "label": "deformation",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.7523,
+      "kind": "pipeline",
+      "label": "camera material scatter",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.358,
+      "kind": "shader module",
+      "label": "controls_generic_a0_d1",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.7854,
+      "kind": "shader module",
+      "label": "camera_0_1_classify",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.9744,
+      "kind": "pipeline",
+      "label": "packed opaque depth",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 1.1942000000000002,
+      "kind": "pipeline",
+      "label": "packed opaque depth",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0584,
+      "kind": "shader module",
+      "label": "control_resolve_single_resolve_denoise",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 2.0495,
+      "kind": "pipeline",
+      "label": "decoupled visibility",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 1.1747,
+      "kind": "pipeline",
+      "label": "decoupled visibility",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0246,
+      "kind": "shader module",
+      "label": "gi_demand_build",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.055600000000000004,
+      "kind": "shader module",
+      "label": "resolve_resolve_color",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0494,
+      "kind": "shader module",
+      "label": "resolve_post_source",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.4486,
+      "kind": "pipeline",
+      "label": "GI exact consumer demand",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.998,
+      "kind": "pipeline",
+      "label": "decoupled transparent fragments",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.2718,
+      "kind": "pipeline",
+      "label": "single-sample controls",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0434,
+      "kind": "shader module",
+      "label": "ao_blur_vertical",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.26870000000000005,
+      "kind": "pipeline",
+      "label": "post_source",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.4487,
+      "kind": "pipeline",
+      "label": "resolve_color",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 2.6656,
+      "kind": "pipeline",
+      "label": "packed opaque controls key=9000000100000002",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 1.6509999999999998,
+      "kind": "pipeline",
+      "label": "packed opaque controls key=9000000100000000",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.18780000000000002,
+      "kind": "pipeline",
+      "label": "AO per-sample vertical reconstruction",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 1.5410000000000001,
+      "kind": "pipeline",
+      "label": "packed controls key=2f000000100000000",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 1.2705,
+      "kind": "pipeline",
+      "label": "packed controls key=f000000100000000",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 2.5865,
+      "kind": "pipeline",
+      "label": "camera material classify",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 6.5373,
+      "kind": "pipeline",
+      "label": "camera result composition",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 2.6647,
+      "kind": "shader module",
+      "label": "gi_programs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 2.7452,
+      "kind": "shader module",
+      "label": "reflections_programs",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 1.8632,
+      "kind": "shader module",
+      "label": "camera material evaluate opaque table",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 4.487900000000001,
+      "kind": "shader module",
+      "label": "camera material evaluate table",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 10.579699999999999,
+      "kind": "pipeline",
+      "label": "camera material evaluate opaque table",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 14.8789,
+      "kind": "pipeline",
+      "label": "ray-traced diffuse indirect",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 14.647200000000002,
+      "kind": "pipeline",
+      "label": "hardware reflections",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 22.201999999999998,
+      "kind": "pipeline",
+      "label": "camera material evaluate table",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0959,
+      "kind": "shader module",
+      "label": "camera dielectric occupancy",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.5634,
+      "kind": "pipeline",
+      "label": "camera dielectric occupancy",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.4512,
+      "kind": "shader module",
+      "label": "native TLAS placement",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.24659999999999999,
+      "kind": "pipeline",
+      "label": "native TLAS placement",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.4799,
+      "kind": "shader module",
+      "label": "shadow containment refit",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.2431,
+      "kind": "pipeline",
+      "label": "shadow containment refit",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0314,
+      "kind": "shader module",
+      "label": "decoupled_merge_merge",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.20049999999999998,
+      "kind": "pipeline",
+      "label": "decoupled merge",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0147,
+      "kind": "shader module",
+      "label": "denoise_pack",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0961,
+      "kind": "pipeline",
+      "label": "denoise_pack",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0079,
+      "kind": "shader module",
+      "label": "denoise_unpack",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.1314,
+      "kind": "pipeline",
+      "label": "denoise_unpack",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0124,
+      "kind": "shader module",
+      "label": "display_stats_reduce",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0994,
+      "kind": "pipeline",
+      "label": "exposure report",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0084,
+      "kind": "shader module",
+      "label": "display_stats_packed_reduce",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 0.0686,
+      "kind": "pipeline",
+      "label": "exposure report",
+      "slang_ms": 0.0
+    },
+    {
+      "driver_ms": 59.2677,
+      "kind": "denoiser workspace",
+      "label": "OIDN GPU filters",
+      "slang_ms": 0.0
+    }
+  ],
+  "stages": {
+    "denoise": {
+      "busy_ms": 86.1733,
+      "wait_ms": 88.8599
+    },
+    "driver_pipeline": {
+      "busy_ms": 111.99880000000003,
+      "count": 76,
+      "wall_ms": 51.0347
+    },
+    "encode": {
+      "busy_ms": 5.6674,
+      "count": 3,
+      "wall_ms": 5.6674
+    },
+    "first_frame_ms": 764.9988,
+    "frames_ms": 770.9982,
+    "gpu_ms": 658.746784,
+    "gpu_pass_ms": {
+      "acceleration structures": 0.9067200000000002,
+      "clusters": 0.0704,
+      "controls": 0.388896,
+      "deform": 2.4900160000000002,
+      "depth": 0.220416,
+      "exposure": 0.01136,
+      "forward": 1.4512319999999999,
+      "gi beauty": 8.541024,
+      "gi demand": 0.40143999999999996,
+      "gi pilots": 14.979391999999999,
+      "gi reconstruction": 1.070688,
+      "material classify": 3.7179520000000004,
+      "material compose": 9.159872000000002,
+      "post_source": 1.2773119999999998,
+      "reflections": 66.213856,
+      "resolve": 0.15711999999999998,
+      "shade": 454.70995199999993,
+      "transparency": 91.50732799999999,
+      "visibility": 1.4718079999999998
+    },
+    "pipeline_cache_publish": {
+      "busy_ms": 0.0,
+      "count": 0,
+      "wall_ms": 0.0
+    },
+    "pipeline_cache_serialize": {
+      "busy_ms": 18.831400000000002,
+      "count": 1,
+      "wall_ms": 18.831400000000002
+    },
+    "setup_ms": 996.9089,
+    "slang_code_generation": {
+      "busy_ms": 0.0,
+      "count": 0,
+      "wall_ms": 0.0
+    },
+    "slang_front_end": {
+      "busy_ms": 0.0,
+      "count": 0,
+      "wall_ms": 0.0
+    },
+    "truncated": false,
+    "version": 1,
+    "wall_ms": 1767.9073999999998
+  },
+  "still_time": 0.0,
+  "texture_cache_hits": 0,
+  "texture_upload_ms": 0.07079999999999999,
+  "transient_bytes": [
+    1053140084,
+    1053140084
+  ],
+  "version": 4,
+  "video_write": false,
+  "wall_ms": 1767.9073999999998
+}

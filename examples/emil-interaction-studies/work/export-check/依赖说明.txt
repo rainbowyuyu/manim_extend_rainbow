@@ -1,0 +1,1 @@
+源码已导出。Three.js 样本请共用记忆库 shared/three，并将 /deps/three/ 路由映射到它；不复制 node_modules。原始运行入口见 entry.json。

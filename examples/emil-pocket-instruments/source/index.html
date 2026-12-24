@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>口袋里的四件仪器 · 交互短片</title>
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+  <main>
+    <header><h1>口袋里的四件仪器</h1>
+      <nav aria-label="选择短片">
+        <a href="#eclipse" data-scene="eclipse">追一场日全食</a>
+        <a href="#rail" data-scene="rail">午夜道岔</a>
+        <a href="#music" data-scene="music">纸带八音盒</a>
+        <a href="#type" data-scene="type">一横之差</a>
+      </nav>
+    </header>
+    <div class="stage"><canvas id="film" width="1280" height="720" tabindex="0" aria-label="短片画面"></canvas></div>
+    <div class="controls">
+      <button id="playback" class="icon" title="暂停" aria-label="暂停"><img alt="" src="assets/pause.svg"></button>
+      <output id="time" aria-label="播放时间"></output>
+      <input id="scrub" type="range" aria-label="演示进度" min="0" max="10" value="0" step="0.0166667">
+      <div class="modes" role="group" aria-label="操作模式">
+        <button id="demo" title="观看演示" aria-pressed="true"><img alt="" src="assets/clapperboard.svg"><span>看演示</span></button>
+        <button id="live" title="亲手玩" aria-pressed="false"><img alt="" src="assets/mouse-pointer-2.svg"><span>亲手玩</span></button>
+      </div>
+      <button id="reset" class="icon" title="重新开始" aria-label="重新开始"><img alt="" src="assets/rotate-ccw.svg"></button>
+      <button id="sound" class="icon" hidden type="button" aria-label="开启声音" aria-pressed="false" title="开启声音"><img src="assets/volume-x.svg" alt=""></button>
+    </div>
+    <div id="touch-score" hidden>
+      <div id="pitch-keys" class="pitch-keys" role="group" aria-label="编辑音高"></div>
+      <div id="beat-keys" class="beat-keys" role="group" aria-label="打孔拍位"></div>
+    </div>
+    <span class="sr" id="status" role="status"></span>
+  </main>
+  <script src="model.js"></script><script src="drawing.js"></script><script src="eclipse.js"></script>
+  <script src="rail.js"></script><script src="music.js"></script><script src="type.js"></script>
+  <script src="sound.js"></script><script src="player.js"></script>
+</body>
+</html>

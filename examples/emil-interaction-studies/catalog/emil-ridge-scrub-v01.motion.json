@@ -1,0 +1,19 @@
+{
+  "id": "emil-ridge-scrub-v01",
+  "name": "山脊走读 · 接住滑行的地图",
+  "category": "visualization",
+  "subcategory": "地形剖面与手势",
+  "tags": ["Emil Kowalski", "gestures", "直接操控", "惯性", "中途接管", "剖面", "地图"],
+  "description": "横拖地图，准星沿山脊采样。松手后地图续行，途中能抓住再反向拖动。右侧海拔和剖面追踪同一个点。",
+  "usage": "适合剖面采样、沿线读数或时间轴定位。将地图和图表绑定到同一个采样坐标，松开后以手速决定停靠站点。",
+  "duration": 7.5,
+  "review_status": "pending",
+  "preview": "D:/python_project/manim_extend_rainbow/examples/emil-interaction-studies/out/ridge.mp4",
+  "poster": "D:/python_project/manim_extend_rainbow/examples/emil-interaction-studies/out/ridge.png",
+  "source_dir": "D:/python_project/manim_extend_rainbow/examples/emil-interaction-studies/source",
+  "source_media": ["assets/relief.webp", "assets/as08-14-2383.jpg", "assets/as11-40-5903.jpg", "assets/as17-148-22727.jpg"],
+  "code": "motion.js",
+  "review": "Ego Lite 实操确认拖动约 167 像素、滑行时接住再反向拖动 75 像素，方向键可切换采样站。MP4 为 1280 × 720、60 fps，450 帧全部解码，已查看关键画面。",
+  "notes": "导出后打开 source/index.html#ridge，点「亲手试」后拖动地图。时间线在 motion.js 的 tracks.ridge，读数和剖面绘制在 art.js。",
+  "provenance": "本项目原创运动模型和合成地形。设计练习取自 emilkowalski/skills 的 gestures 与 animate，固定版本与 MIT 许可、共用源包内 NASA 照片出处和 Lucide 图标许可见 README.md。"
+}

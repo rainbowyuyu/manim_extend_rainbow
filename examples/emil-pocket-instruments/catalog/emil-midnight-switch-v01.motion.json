@@ -1,0 +1,27 @@
+{
+  "id": "emil-midnight-switch-v01",
+  "name": "午夜道岔 · 等车尾过去",
+  "category": "story",
+  "subcategory": "指令延迟与轨道叙事",
+  "tags": [
+    "Emil Kowalski",
+    "口袋里的四件仪器",
+    "列车",
+    "扳道",
+    "联锁示意",
+    "状态交接",
+    "弧长",
+    "场景叙事"
+  ],
+  "description": "第一列驶向轮渡码头。车头进岔后手柄扳向山顶天文台，尖轨继续护送原列车，等车尾离开才换轨。第二列驶向山上。",
+  "usage": "适合解释设备占用、延后执行与队列。让手柄展示观众的意图，让真实驶向展示生效时机，两者之间的时间差构成这个镜头的悬念。",
+  "duration": 12,
+  "review_status": "pending",
+  "preview": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/out/rail.mp4",
+  "poster": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/out/rail.png",
+  "source_dir": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/source",
+  "code": "rail.js",
+  "review": "Ego 实操在占岔期间反扳，核对排队请求、清岔切换及两列去向。1280 × 720、60 fps，720 帧全部解码。",
+  "notes": "打开 source/index.html#rail。3.53 秒新命令到达，约 4.24 秒清岔。rail.js 的轨道和车厢按弧长取点，model.js 的 railway 保存每列车进岔时的方向。这是简化联锁示意。",
+  "provenance": "原创画面、交互与演示编排。八音盒为原创程序音源。设计参考 emilkowalski/skills 的直接操控和动作编排；上游固定版本、Lucide 图标来源与许可见 source/README.md 及 assets/。"
+}

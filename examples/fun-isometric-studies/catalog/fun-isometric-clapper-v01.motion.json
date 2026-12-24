@@ -1,0 +1,31 @@
+{
+  "id": "fun-isometric-clapper-v01",
+  "name": "场记板拍合",
+  "category": "rhythm",
+  "subcategory": "等距动态贴纸",
+  "tags": [
+    "fun-isometric",
+    "等距贴纸",
+    "透明叠加",
+    "铰链",
+    "拍合",
+    "接触回弹",
+    "开场切点"
+  ],
+  "description": "上板绕左侧铆钉打开，第 84 帧与下板接触，板身稍向下让位并回弹。",
+  "usage": "对准 1.40 秒的接触点切入章节，或在这帧落下拍板音。",
+  "duration": 3,
+  "review_status": "pending",
+  "preview": "D:/python_project/manim_extend_rainbow/examples/fun-isometric-studies/out/video/clapper.mp4",
+  "poster": "D:/python_project/manim_extend_rainbow/examples/fun-isometric-studies/out/video/clapper.png",
+  "source_dir": "D:/python_project/manim_extend_rainbow/examples/fun-isometric-studies/source",
+  "source_media": [
+    "overlays/clapper.webm",
+    "overlays/compass.webm",
+    "overlays/instant-camera.webm"
+  ],
+  "code": "icons.ts",
+  "review": "通过 fi check 的层级、出界与循环接缝检查。Ego Lite 已验证循环、逐帧定位和换色。MP4 与带透明通道的 WebM 已完整解码，640 × 640、60 fps、180 帧，各帧透明背景和不透明主体均有抽样。",
+  "notes": "导出后直接打开 source/index.html，对应的透明素材在 source/overlays/clapper.webm。",
+  "provenance": "本地等距动态贴纸项目原创造型与动作编排。绘制内核与关键帧预设采用 Kelvin Adithya 的 fun-isometric（MIT，https://github.com/kelvinkn17/skills/tree/main/skills/fun-isometric），视觉灵感来自 Slush。播放器采用 Lucide 播放和暂停图标，许可随源包保留。"
+}

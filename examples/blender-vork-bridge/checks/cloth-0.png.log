@@ -1,0 +1,13 @@
+[0s] Render: loading scene
+
+WARNING: REQUESTED EFFECT DROPPED [gltf_extension]
+  requested: {"file":"examples/blender-vork-bridge/source/cloth\\model.glb","extension":"KHR_materials_anisotropy","materials":[{"index":2,"name":"Midnight peacock silk","extensions":{"KHR_materials_clearcoat":{"clearcoatFactor":0.07500000298023224},"KHR_materials_sheen":{"sheenColorFactor":[1.0,1.0,1.0],"sheenRoughnessFactor":0.41999998688697815},"KHR_materials_anisotropy":{"anisotropyStrength":0.25999999046325684}}},{"index":3,"name":"Bone silk selvage","extensions":{"KHR_materials_clearcoat":{"clearcoatFactor":0.07500000298023224},"KHR_materials_sheen":{"sheenColorFactor":[1.0,1.0,1.0],"sheenRoughnessFactor":0.41999998688697815},"KHR_materials_anisotropy":{"anisotropyStrength":0.25999999046325684}}},{"index":4,"name":"Vermilion thread","extensions":{"KHR_materials_clearcoat":{"clearcoatFactor":0.07500000298023224},"KHR_materials_sheen":{"sheenColorFactor":[1.0,1.0,1.0],"sheenRoughnessFactor":0.41999998688697815},"KHR_materials_anisotropy":{"anisotropyStrength":0.25999999046325684}}},{"index":5,"name":"Ink selvage","extensions":{"KHR_materials_clearcoat":{"clearcoatFactor":0.07500000298023224},"KHR_materials_sheen":{"sheenColorFactor":[1.0,1.0,1.0],"sheenRoughnessFactor":0.41999998688697815},"KHR_materials_anisotropy":{"anisotropyStrength":0.25999999046325684}}}],"primitive_variants":[]}
+  dropped: KHR_materials_anisotropy: not applied yet (4 materials, 0 primitives affected)
+
+render: std/final; 8 samples (fixed); denoise on; 768x432; 1 frames
+[1s] Render: writing files and reports; shader jobs 0/0; driver pipelines 27/27 complete (discovered so far); done
+Rendered 1 frames in 0.914s; outputs: examples/blender-vork-bridge/checks/cloth-0.png
+Sidecars: examples/blender-vork-bridge/checks\cloth-0.png.meta.json, examples/blender-vork-bridge/checks\cloth-0.png.timings.json
+exposure: 0% clipped, 0% near-black, mean 0.52
+
+WARNING: 1 RENDER WARNING(S): gltf_extension. Review the detailed warnings above and in render metadata before accepting this render.

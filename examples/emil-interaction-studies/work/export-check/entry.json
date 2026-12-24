@@ -1,0 +1,44 @@
+{
+  "id": "emil-apollo-archive-v01",
+  "name": "阿波罗底片 · 飞行中撤回",
+  "category": "rhythm",
+  "subcategory": "对象转移与补位",
+  "tags": [
+    "Emil Kowalski",
+    "choreograph",
+    "可打断动画",
+    "布局补位",
+    "收纳",
+    "前景遮挡",
+    "撤回"
+  ],
+  "description": "点选月球任务的照片，邻片随即补位。选中的照片沿弧线滑进档案袋，计数在到达时更新。半途撤回可以看到照片减速折返。",
+  "usage": "适合素材归组、样本筛选与队列整理。给移动主体一个稳定的去处，让邻片并行补位，并从当前位置和速度处理撤回。",
+  "duration": 8,
+  "review_status": "pending",
+  "code": "motion.js",
+  "review": "Ego Lite 实操确认空中撤回、键盘归档与复原，以及减少动态效果时立即归位。复看入袋轨迹、袋口遮挡和计数。MP4 为 1280 × 720、60 fps，480 帧全部解码。",
+  "notes": "导出后打开 source/index.html#archive。演示 5.54 秒再次收起照片，5.72 秒原路撤回。Archive 负责运动，art.js 中的 archive() 决定袋口前后的遮挡和入袋计数。",
+  "provenance": "本项目原创底片架、档案袋及动作编排。照片来自 NASA 的 AS08-14-2383、AS11-40-5903、AS17-148-22727。设计参考 emilkowalski/skills 的 choreograph，素材链接、技能版本和 Lucide 许可见源包 README.md。",
+  "media": {
+    "path": "library/media/f9/f904dc49321cff3a9d51ee3d97ec168301af8846633697309581a710b1530d30.mp4",
+    "sha256": "f904dc49321cff3a9d51ee3d97ec168301af8846633697309581a710b1530d30",
+    "bytes": 938949,
+    "original": "D:\\python_project\\manim_extend_rainbow\\examples\\emil-interaction-studies\\out\\archive.mp4"
+  },
+  "poster_asset": {
+    "path": "library/media/51/5138a4aec16d1af0ec099e35eaa7cd72c3421ce84990c72505127977bc198c2d.png",
+    "sha256": "5138a4aec16d1af0ec099e35eaa7cd72c3421ce84990c72505127977bc198c2d",
+    "bytes": 347708,
+    "original": "D:\\python_project\\manim_extend_rainbow\\examples\\emil-interaction-studies\\out\\archive.png"
+  },
+  "source": {
+    "path": "library/sources/7056a2998186f046ec1b6a6654626dee1107a6a6a1608c8d3325ac0e7e25c39c",
+    "sha256": "7056a2998186f046ec1b6a6654626dee1107a6a6a1608c8d3325ac0e7e25c39c",
+    "original": "D:\\python_project\\manim_extend_rainbow\\examples\\emil-interaction-studies\\source",
+    "files": 22
+  },
+  "fingerprint": "980bf0f1680b47a205591b79446736035ffdf6bbb3b57674ce405f5ec2d497ab",
+  "created": "2026-11-25T13:42:59+0800",
+  "favorite": false
+}

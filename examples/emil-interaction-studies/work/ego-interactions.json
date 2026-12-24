@@ -1,0 +1,145 @@
+{
+  "ridgeStart": {
+    "scene": "ridge",
+    "mode": "live",
+    "playing": false,
+    "t": 0.0073000000119236574,
+    "position": 835,
+    "height": 2292,
+    "gripped": false
+  },
+  "dragged": {
+    "scene": "ridge",
+    "mode": "live",
+    "playing": false,
+    "t": 0.03769999998807805,
+    "position": 1001.9999877161949,
+    "height": 2063,
+    "gripped": true
+  },
+  "caught": {
+    "scene": "ridge",
+    "mode": "live",
+    "playing": false,
+    "t": 0.05389999997615291,
+    "position": 1020.1697310091313,
+    "height": 2044.8302689908687,
+    "gripped": true
+  },
+  "reverse": {
+    "scene": "ridge",
+    "mode": "live",
+    "playing": false,
+    "t": 0.06199999999999761,
+    "position": 945.1697310091312,
+    "height": 2049.3210759634753,
+    "gripped": true
+  },
+  "filed": {
+    "scene": "archive",
+    "mode": "live",
+    "playing": false,
+    "t": 0.0461000000238414,
+    "filed": [
+      1
+    ],
+    "poses": [
+      {
+        "f": 0,
+        "x": 163,
+        "y": 363,
+        "scale": 1,
+        "angle": -0.045
+      },
+      {
+        "f": 0.013638000596173594,
+        "x": 418.9056143893014,
+        "y": 355.3294601875086,
+        "scale": 0.997408779886727,
+        "angle": 0.019490501797837987
+      },
+      {
+        "f": 0,
+        "x": 648.9485876986466,
+        "y": 363,
+        "scale": 1,
+        "angle": -0.024
+      }
+    ]
+  },
+  "undone": {
+    "scene": "archive",
+    "mode": "live",
+    "playing": false,
+    "t": 0.07469999998808419,
+    "filed": [],
+    "poses": [
+      {
+        "f": 0,
+        "x": 163,
+        "y": 363,
+        "scale": 1,
+        "angle": -0.045
+      },
+      {
+        "f": 0.09395966090791617,
+        "x": 471.3556585728693,
+        "y": 310.93886529455165,
+        "scale": 0.9821476644274959,
+        "angle": -0.0066924066436772935
+      },
+      {
+        "f": 0,
+        "x": 608.9057427264236,
+        "y": 363,
+        "scale": 1,
+        "angle": -0.024
+      }
+    ]
+  },
+  "short": {
+    "scene": "press",
+    "mode": "live",
+    "playing": false,
+    "t": 0.3721999999880694,
+    "level": 0.28599999999006087,
+    "struck": null,
+    "held": true
+  },
+  "cancelled": {
+    "scene": "press",
+    "mode": "live",
+    "playing": false,
+    "t": 0.6071999999880688,
+    "level": 0,
+    "struck": null,
+    "held": false
+  },
+  "full": {
+    "scene": "press",
+    "mode": "live",
+    "playing": false,
+    "t": 1.8349999999999937,
+    "level": 1,
+    "struck": 1.8114999999999923,
+    "held": false
+  },
+  "again": {
+    "scene": "press",
+    "mode": "live",
+    "playing": false,
+    "t": 1.8729999999999905,
+    "level": 1,
+    "struck": 1.8114999999999923,
+    "held": false
+  },
+  "reset": {
+    "scene": "press",
+    "mode": "live",
+    "playing": false,
+    "t": 2.421199999988076,
+    "level": 0,
+    "struck": null,
+    "held": false
+  }
+}

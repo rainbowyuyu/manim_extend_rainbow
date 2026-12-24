@@ -1,0 +1,22 @@
+[0s] Render: loading scene
+[5s] Render: preparing scene, shaders and encoder; shader jobs 5/9; driver pipelines 21/22 complete (discovered so far)
+[10s] Render: preparing scene, shaders and encoder; shader jobs 5/9; driver pipelines 22/22 complete (discovered so far)
+[15s] Render: preparing scene, shaders and encoder; shader jobs 6/9; driver pipelines 22/23 complete (discovered so far)
+[20s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 22/26 complete (discovered so far)
+[25s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 23/26 complete (discovered so far)
+[30s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 23/26 complete (discovered so far)
+[35s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 23/26 complete (discovered so far)
+[40s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 23/26 complete (discovered so far)
+[45s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 23/26 complete (discovered so far)
+[50s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 24/26 complete (discovered so far)
+[55s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 24/26 complete (discovered so far)
+[60s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 24/26 complete (discovered so far)
+[65s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 24/26 complete (discovered so far)
+[70s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 25/26 complete (discovered so far)
+[75s] Render: preparing scene, shaders and encoder; shader jobs 9/9; driver pipelines 25/26 complete (discovered so far)
+[80s] Render: preparing scene, shaders and encoder; shader jobs 9/10; driver pipelines 26/26 complete (discovered so far)
+render: std/final; 8 samples (fixed); denoise on; 768x432; 1 frames
+[82s] Render: writing files and reports; shader jobs 10/10; driver pipelines 34/34 complete (discovered so far); done
+Rendered 1 frames in 82.333s; outputs: examples/blender-vork-bridge/checks/optic-2.5.png
+Sidecars: examples/blender-vork-bridge/checks\optic-2.5.png.meta.json, examples/blender-vork-bridge/checks\optic-2.5.png.timings.json
+exposure: 0.1% clipped, 0% near-black, mean 0.37

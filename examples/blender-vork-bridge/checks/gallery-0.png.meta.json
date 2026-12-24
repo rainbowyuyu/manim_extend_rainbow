@@ -1,0 +1,93 @@
+{
+  "denoiser": "gpu",
+  "exposure": {
+    "clipped": 0.0,
+    "coverage": 1.0,
+    "frames": 1,
+    "mean": 0.5557452089772941,
+    "near_black": 0.0,
+    "worst_clipped": {
+      "frame": 0,
+      "share": 0.0
+    },
+    "worst_near_black": {
+      "frame": 0,
+      "share": 0.0
+    }
+  },
+  "fps": 24,
+  "frames": [
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0,
+        "coverage": 1.0,
+        "mean": 0.5557452089772941,
+        "near_black": 0.0
+      },
+      "index": 0,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.0
+    }
+  ],
+  "object_ids": [
+    {
+      "gltf_node_index": 0,
+      "gltf_node_name": "realized_gallery",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 1
+    },
+    {
+      "name": "ground",
+      "node_index": 1,
+      "pass_index": 2
+    }
+  ],
+  "output_display": "sRGB",
+  "output_png_depth": 8,
+  "profile": {
+    "level": 1,
+    "name": "std/final",
+    "version": 4
+  },
+  "render_settings": {
+    "adaptive": false,
+    "denoise": true,
+    "frames": 1,
+    "profile": {
+      "level": 1,
+      "name": "std/final",
+      "version": 4
+    },
+    "resolution": [
+      768,
+      432
+    ],
+    "samples": 8
+  },
+  "settings": {
+    "denoiser": {},
+    "fast_gi": {
+      "method": "ray"
+    },
+    "integrator": "raster",
+    "previs": false,
+    "probes": null,
+    "reconstruct": false,
+    "reflections": "ray",
+    "refraction": "ray",
+    "samples": 8,
+    "seed": 0,
+    "shadow_method": "auto",
+    "subsurface_method": null
+  },
+  "version": 3,
+  "warnings": []
+}

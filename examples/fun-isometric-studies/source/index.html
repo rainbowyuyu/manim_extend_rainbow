@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>等距动态贴纸 · fun-isometric</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>等距动态贴纸</h1>
+      <fieldset class="swatches">
+        <legend>配色</legend>
+        <label title="工作室"><input type="radio" name="palette" value="studio" checked><span class="colors studio"></span>工作室</label>
+        <label title="孔版印刷"><input type="radio" name="palette" value="riso"><span class="colors riso"></span>孔版印刷</label>
+        <label title="抹茶"><input type="radio" name="palette" value="matcha"><span class="colors matcha"></span>抹茶</label>
+      </fieldset>
+    </header>
+    <section class="gallery" aria-label="三个同步播放的动作案例">
+      <figure>
+        <div class="paper clapper"><canvas id="clapper" role="img" aria-label="上板绕铆钉抬起，拍合后板身回弹">场记板</canvas></div>
+        <figcaption><h2>场记板</h2>
+          <div class="cues" role="group" aria-label="场记板关键帧">
+            <button data-frame="50">开板</button><button data-frame="84">拍合</button><button data-frame="90">回弹</button>
+          </div>
+        </figcaption>
+      </figure>
+      <figure>
+        <div class="paper compass"><canvas id="compass" role="img" aria-label="外环转动，罗盘指针来回摆动后归北">罗盘</canvas></div>
+        <figcaption><h2>罗盘</h2>
+          <div class="cues" role="group" aria-label="罗盘关键帧">
+            <button data-frame="46">偏转</button><button data-frame="54">回摆</button><button data-frame="126">归位</button>
+          </div>
+        </figcaption>
+      </figure>
+      <figure>
+        <div class="paper instant-camera"><canvas id="instant-camera" role="img" aria-label="快门下压后闪光，一张山景相纸从机身吐出">拍立得</canvas></div>
+        <figcaption><h2>拍立得</h2>
+          <div class="cues" role="group" aria-label="拍立得关键帧">
+            <button data-frame="32">闪光</button><button data-frame="59">出片</button><button data-frame="94">照片到位</button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="transport" aria-label="时间轴">
+      <button id="play" type="button" aria-label="暂停" title="暂停"><img src="lucide/pause.svg" alt="" width="22" height="22"></button>
+      <output for="frame" id="position" aria-live="off">0.00 s · F000</output>
+      <input id="frame" type="range" min="0" max="179" value="0" step="1" aria-label="当前帧">
+      <span class="spec">3 秒循环 · 60 fps</span>
+    </section>
+  </main>
+</body>
+</html>

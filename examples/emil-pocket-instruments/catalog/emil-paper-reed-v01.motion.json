@@ -1,0 +1,27 @@
+{
+  "id": "emil-paper-reed-v01",
+  "name": "纸带八音盒 · 把空拍打响",
+  "category": "rhythm",
+  "subcategory": "机械声画同步与节拍编辑",
+  "tags": [
+    "Emil Kowalski",
+    "口袋里的四件仪器",
+    "八音盒",
+    "纸带打孔",
+    "簧片",
+    "和声",
+    "可编辑节奏",
+    "原创音效"
+  ],
+  "description": "在纸带上打一个孔，等它经过簧片才听见新音。再给已有的一拍添一个低音，单音变成和声。新孔边的红圈跟纸一起移动。",
+  "usage": "适合讲编码如何变成声音、乐谱和时序。让输入与结果隔开一段看得见的路，观众能先预测声音，再听见它。",
+  "duration": 10.5,
+  "review_status": "pending",
+  "preview": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/out/music.mp4",
+  "poster": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/out/music.png",
+  "source_dir": "D:/python_project/manim_extend_rainbow/examples/emil-pocket-instruments/source",
+  "code": "music.js",
+  "review": "Ego 实操打孔、补孔及启用声音。390 像素视口下拍位键有 44 × 44 像素。成片 630 帧全部解码，48 kHz 音轨的三个敲击与源音相关系数大于 0.999。",
+  "notes": "打开 source/index.html#music，点扬声器。第 4 格 G5 在 4.96 秒首次发声，第 7 格 G4 在 9.36 秒与 E5 同响。model.js 生成敲击事件，music.js 画纸带与簧片，sound.js 合成音乐。",
+  "provenance": "原创画面、交互与演示编排。八音盒为原创程序音源。设计参考 emilkowalski/skills 的直接操控和动作编排；上游固定版本、Lucide 图标来源与许可见 source/README.md 及 assets/。"
+}

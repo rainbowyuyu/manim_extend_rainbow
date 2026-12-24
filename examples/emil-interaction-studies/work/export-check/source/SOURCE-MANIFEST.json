@@ -1,0 +1,28 @@
+{
+  "sha256": "7056a2998186f046ec1b6a6654626dee1107a6a6a1608c8d3325ac0e7e25c39c",
+  "original": "D:\\python_project\\manim_extend_rainbow\\examples\\emil-interaction-studies\\source",
+  "files": {
+    "art.js": "fb86b387f1be001879b36ab3b776bc2e769a2d69249fe809cabb0cc91907dd91",
+    "assets/as08-14-2383.jpg": "4326e44ea3266c7dd28a65f17117290ca16000f2a719af32b8c79b0e36e8c058",
+    "assets/as11-40-5903.jpg": "24bf4ce093822101801f5ba3cad3f84525a5c6a42927b0a29579581c13c691ce",
+    "assets/as17-148-22727.jpg": "a68408d781f529434e210cf261c43fb529754659e300bbc9385a71441ecc0a83",
+    "assets/clapperboard.svg": "e4d78946cda7812f13c431c68b6d4d0077a92217c7f468667a203f237e247d7e",
+    "assets/LICENSE-emil.txt": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "assets/LICENSE-lucide.txt": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+    "assets/mouse-pointer-2.svg": "a87128b1d33024c22ab598d1ce313081ce8942efd1a70274215bcc53421b7c7e",
+    "assets/pause.svg": "f122ec4ea7f5693a0b1baafa9c708b53980dc87b4aacb297c6e6f71c1a4c115c",
+    "assets/play.svg": "d7c34786135922a92b6896f6c2384ceeb0346afbf6041dc79982011411409833",
+    "assets/relief.webp": "2a1c698136ae18b8c1103fc777fa2a1385cd050d8856601b93b4dcbc11ad65cd",
+    "assets/rotate-ccw.svg": "622685386ab4017eabfde01cd74550a20b1924df233b353f73b6b155371f2afd",
+    "assets/transect.js": "9eecc3b65ed5bbfa5de7ab2bbdeffe49ab96959ea43d7bded61ce0d8f5c9f456",
+    "assets/undo-2.svg": "efad2edbbd2be6038cc23fd64df2d012fad5cc6460dfbf227cfa3d990e9e897f",
+    "index.html": "f98ea82ad31a1edc869c0179b85a3a163489bf0c3e1b998ac274616081878425",
+    "make-terrain.py": "914463aaa33beac3e4373973ff203f9358c9e8371a5cd3fb33d23ad67619ed79",
+    "motion.js": "7c7e24bf5bf1a69db1d2a14903de81f50e50fdd4d3b5f2260e746fc930ce0aaa",
+    "player.js": "e1c2d130d330c9333dddb2b4258cbf8643a6e42b4234e2635bd06be38c89a7d8",
+    "print.js": "fc4728ff76f3decadea85b591607db73ecd02c87f6b02e6407ec9ee8ea65fa59",
+    "README.md": "b46f9520574810f25da6358b544f5d0e446e61a08a0ede90d3b5c65bb4b267ab",
+    "render.py": "b0e898a0feb176df930d7f38c3caa00aafde7129663c1c21f55b626e67b1c154",
+    "studio.css": "08863ff5b6c82a07a0497e6064d37a340068288cf69839bf5df7bd108ccfbd39"
+  }
+}

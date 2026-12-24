@@ -1,0 +1,31 @@
+{
+  "id": "fun-isometric-compass-v01",
+  "name": "罗盘越位归北",
+  "category": "visualization",
+  "subcategory": "等距动态贴纸",
+  "tags": [
+    "fun-isometric",
+    "等距贴纸",
+    "透明叠加",
+    "指针",
+    "超调",
+    "阻尼回摆",
+    "方向"
+  ],
+  "description": "外环先偏转，指针随后越过北向，左右回摆逐次减小，第 126 帧归位。",
+  "usage": "可用于解释超调和稳定时间。它是运动示意，幅度与时长可以配合讲解调整。",
+  "duration": 3,
+  "review_status": "pending",
+  "preview": "D:/python_project/manim_extend_rainbow/examples/fun-isometric-studies/out/video/compass.mp4",
+  "poster": "D:/python_project/manim_extend_rainbow/examples/fun-isometric-studies/out/video/compass.png",
+  "source_dir": "D:/python_project/manim_extend_rainbow/examples/fun-isometric-studies/source",
+  "source_media": [
+    "overlays/clapper.webm",
+    "overlays/compass.webm",
+    "overlays/instant-camera.webm"
+  ],
+  "code": "icons.ts",
+  "review": "通过 fi check 的层级、出界与循环接缝检查。Ego Lite 已验证循环、逐帧定位和换色。MP4 与带透明通道的 WebM 已完整解码，640 × 640、60 fps、180 帧，各帧透明背景和不透明主体均有抽样。",
+  "notes": "导出后直接打开 source/index.html，对应的透明素材在 source/overlays/compass.webm。",
+  "provenance": "本地等距动态贴纸项目原创造型与动作编排。绘制内核与关键帧预设采用 Kelvin Adithya 的 fun-isometric（MIT，https://github.com/kelvinkn17/skills/tree/main/skills/fun-isometric），视觉灵感来自 Slush。播放器采用 Lucide 播放和暂停图标，许可随源包保留。"
+}

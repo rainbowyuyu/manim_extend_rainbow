@@ -1,0 +1,17 @@
+{
+  "id": "vork-blender-cloth-contact-v01",
+  "name": "绕看丝巾的两次接触",
+  "category": "visualization",
+  "subcategory": "布料仿真回放",
+  "tags": ["Blender", "Vork", "GLB", "布料", "碰撞", "形变", "Morph Target", "接触顺序"],
+  "duration": 3.5,
+  "description": "丝巾先搭上玉球，再落到铜球上。相机绕向侧面，能同时看见承托点和在两球之间堆起的褶皱。",
+  "usage": "要换观察接触的角度，可在 Vork 移动相机重拍同一次落布。要换球的位置、重力或丝巾刚度，回到原 Blender 工程重新解算。看布边厚度和精细织纹时参照 Blender 原版。",
+  "preview": "examples/blender-vork-bridge/previews/cloth-contact.mp4",
+  "poster": "examples/blender-vork-bridge/previews/cloth-contact.jpg",
+  "source_dir": "examples/blender-vork-bridge/source",
+  "code": "cloth/scene.json",
+  "provenance": "来自本地原创 Blender 案例 blender-silk-contact-v01。解算姿态采样自原 drape.blend，Vork 重拍采用自建原生场景和材质。源包内含本案例接触检查代码。",
+  "review": "84 帧、1280 × 720、24 fps 成片已完整解码并抽帧对照。按 0.045 场景单位容差检查四个材质区的 6,864 个三角面，第 23、32 帧先后接近两球。检查仅覆盖离散采样时刻。",
+  "review_status": "pending"
+}

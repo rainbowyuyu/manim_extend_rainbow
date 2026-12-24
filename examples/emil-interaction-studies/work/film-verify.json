@@ -1,0 +1,44 @@
+{
+  "ridge": {
+    "index": 0,
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "duration": "7.500000",
+    "nb_frames": "450",
+    "decoded_frames": 450,
+    "poster_frame_zero_based": 129,
+    "poster_mean_rgb_difference_0_to_255": 2.823,
+    "size_bytes": 2069231
+  },
+  "archive": {
+    "index": 0,
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "duration": "8.000000",
+    "nb_frames": "480",
+    "decoded_frames": 480,
+    "poster_frame_zero_based": 72,
+    "poster_mean_rgb_difference_0_to_255": 2.089,
+    "size_bytes": 938949
+  },
+  "press": {
+    "index": 0,
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "duration": "7.000000",
+    "nb_frames": "420",
+    "decoded_frames": 420,
+    "poster_frame_zero_based": 282,
+    "poster_mean_rgb_difference_0_to_255": 2.418,
+    "size_bytes": 462715
+  }
+}

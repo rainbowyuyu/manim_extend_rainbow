@@ -1,0 +1,37 @@
+{
+  "status": "ready",
+  "work_date": "2026-11-25",
+  "base_commit": "45693bb4583123d2f12b1f3f7f5c2cc3fd61b6a1",
+  "summary": "已在本机 Codex 个人技能目录安装 Emil Kowalski 的全部 20 个 UI 设计工程技能。原仓库拼写 emilowalski 返回 404，实际来源为 emilkowalski/skills。",
+  "paths": [],
+  "checks": [
+    "官方 Codex 安装器按完整提交安装。20 个技能在安装前均无同名目录。",
+    "逐一比对 29 个上游文件的 Git blob 标识，全部匹配。MIT 许可按同一提交验证，已附在每个技能目录。"
+  ],
+  "source_ids": [
+    "emilkowalski/skills@64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+  ],
+  "next_step": "本地安装已完成。",
+  "facts": [
+    "C:/Users/zju/.codex/skills/animate",
+    "C:/Users/zju/.codex/skills/animate-expo",
+    "C:/Users/zju/.codex/skills/animation-performance",
+    "C:/Users/zju/.codex/skills/animation-vocabulary",
+    "C:/Users/zju/.codex/skills/apple-design",
+    "C:/Users/zju/.codex/skills/ask-emil",
+    "C:/Users/zju/.codex/skills/ask-sonner",
+    "C:/Users/zju/.codex/skills/break-ui",
+    "C:/Users/zju/.codex/skills/choreograph",
+    "C:/Users/zju/.codex/skills/emil-design-eng",
+    "C:/Users/zju/.codex/skills/find-animation-opportunities",
+    "C:/Users/zju/.codex/skills/gestures",
+    "C:/Users/zju/.codex/skills/improve-animations",
+    "C:/Users/zju/.codex/skills/learn-taste",
+    "C:/Users/zju/.codex/skills/mobile-native",
+    "C:/Users/zju/.codex/skills/pick-ui-library",
+    "C:/Users/zju/.codex/skills/prototype",
+    "C:/Users/zju/.codex/skills/remove-animations",
+    "C:/Users/zju/.codex/skills/review-animations",
+    "C:/Users/zju/.codex/skills/write-swift"
+  ]
+}

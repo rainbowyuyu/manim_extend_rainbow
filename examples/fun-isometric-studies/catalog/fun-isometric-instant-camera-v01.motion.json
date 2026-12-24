@@ -1,0 +1,31 @@
+{
+  "id": "fun-isometric-instant-camera-v01",
+  "name": "拍立得吐出山景",
+  "category": "story",
+  "subcategory": "等距动态贴纸",
+  "tags": [
+    "fun-isometric",
+    "等距贴纸",
+    "透明叠加",
+    "固定遮罩",
+    "结果揭示",
+    "相纸出槽",
+    "动作因果"
+  ],
+  "description": "快门下压，闪光亮起，相纸沿固定槽口出现，山景逐步完整显露。",
+  "usage": "适合把输入动作接到可见结果，更换相纸上的图形就能揭示另一项内容。",
+  "duration": 3,
+  "review_status": "pending",
+  "preview": "D:/python_project/manim_extend_rainbow/examples/fun-isometric-studies/out/video/instant-camera.mp4",
+  "poster": "D:/python_project/manim_extend_rainbow/examples/fun-isometric-studies/out/video/instant-camera.png",
+  "source_dir": "D:/python_project/manim_extend_rainbow/examples/fun-isometric-studies/source",
+  "source_media": [
+    "overlays/clapper.webm",
+    "overlays/compass.webm",
+    "overlays/instant-camera.webm"
+  ],
+  "code": "icons.ts",
+  "review": "通过 fi check 的层级、出界与循环接缝检查。Ego Lite 已验证循环、逐帧定位和换色。MP4 与带透明通道的 WebM 已完整解码，640 × 640、60 fps、180 帧，各帧透明背景和不透明主体均有抽样。",
+  "notes": "导出后直接打开 source/index.html，对应的透明素材在 source/overlays/instant-camera.webm。",
+  "provenance": "本地等距动态贴纸项目原创造型与动作编排。绘制内核与关键帧预设采用 Kelvin Adithya 的 fun-isometric（MIT，https://github.com/kelvinkn17/skills/tree/main/skills/fun-isometric），视觉灵感来自 Slush。播放器采用 Lucide 播放和暂停图标，许可随源包保留。"
+}

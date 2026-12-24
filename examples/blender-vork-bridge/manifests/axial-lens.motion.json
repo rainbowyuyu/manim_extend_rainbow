@@ -1,0 +1,17 @@
+{
+  "id": "vork-blender-axial-lens-v01",
+  "name": "绕看八组镜筒拆解",
+  "category": "assembly",
+  "subcategory": "机械装配与侧向运镜",
+  "tags": ["Blender", "Vork", "GLB", "镜筒", "光阑", "沿轴拆解", "分层", "重新布光"],
+  "duration": 4,
+  "description": "摄影机绕至侧面，前环和镜片沿装配轴错开，露出中间的九叶光阑，再回到合拢位置。",
+  "usage": "讲镜片先后关系时，先看展开最清楚的 2.5 秒。要改变层间距或拆装次序，导出对应 Blender 原版改控制器。要让条光擦过新的轮廓，改 Vork 场景的灯位、相机与注视点。",
+  "preview": "examples/blender-vork-bridge/previews/axial-lens.mp4",
+  "poster": "examples/blender-vork-bridge/previews/axial-lens.jpg",
+  "source_dir": "examples/blender-vork-bridge/source",
+  "code": "optic/scene.json",
+  "provenance": "来自本地原创 Blender 案例 blender-axial-lens-v01。建模与动画在 examples/blender-skills-showcase，GLB、采样导出和原生摄影在本源包，可在本机工程复用。",
+  "review": "96 帧、1280 × 720、24 fps 成片已完整解码并抽帧对照。八组控制器的位移按帧传递。用于说明机械装配，光学成像性能须另行验证。",
+  "review_status": "pending"
+}

@@ -1,0 +1,2516 @@
+{
+  "denoiser": "gpu",
+  "exposure": {
+    "clipped": 0.0008330394603587962,
+    "coverage": 1.0,
+    "frames": 96,
+    "mean": 0.3017640998166643,
+    "near_black": 0.00010218867549189818,
+    "worst_clipped": {
+      "frame": 81,
+      "share": 0.0016438802083333333
+    },
+    "worst_near_black": {
+      "frame": 14,
+      "share": 0.0005978732638888889
+    }
+  },
+  "fps": 24,
+  "frames": [
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00035698784722222224,
+        "coverage": 1.0,
+        "mean": 0.30878063497002234,
+        "near_black": 0.00042860243055555555
+      },
+      "index": 0,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.0
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00032660590277777777,
+        "coverage": 1.0,
+        "mean": 0.30874831417279675,
+        "near_black": 0.00044813368055555557
+      },
+      "index": 1,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.041666668
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00033962673611111113,
+        "coverage": 1.0,
+        "mean": 0.30862533594352676,
+        "near_black": 0.0004611545138888889
+      },
+      "index": 2,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.083333336
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0003407118055555556,
+        "coverage": 1.0,
+        "mean": 0.30842815967718695,
+        "near_black": 0.0004448784722222222
+      },
+      "index": 3,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.125
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00029839409722222225,
+        "coverage": 1.0,
+        "mean": 0.30810566852794946,
+        "near_black": 0.0004915364583333333
+      },
+      "index": 4,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.16666667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0003179253472222222,
+        "coverage": 1.0,
+        "mean": 0.3078966996172794,
+        "near_black": 0.0005295138888888889
+      },
+      "index": 5,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.20833333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0003255208333333333,
+        "coverage": 1.0,
+        "mean": 0.3075655676826367,
+        "near_black": 0.0005479600694444444
+      },
+      "index": 6,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.25
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.000361328125,
+        "coverage": 1.0,
+        "mean": 0.30671736650541376,
+        "near_black": 0.0005577256944444445
+      },
+      "index": 7,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.29166666
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00032660590277777777,
+        "coverage": 1.0,
+        "mean": 0.3048807954811572,
+        "near_black": 0.0005718315972222223
+      },
+      "index": 8,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.33333334
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00034505208333333333,
+        "coverage": 1.0,
+        "mean": 0.3037021523366967,
+        "near_black": 0.000517578125
+      },
+      "index": 9,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.375
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0003559027777777778,
+        "coverage": 1.0,
+        "mean": 0.30295845976333685,
+        "near_black": 0.0005414496527777777
+      },
+      "index": 10,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.41666666
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00034505208333333333,
+        "coverage": 1.0,
+        "mean": 0.3020623157526089,
+        "near_black": 0.0005067274305555555
+      },
+      "index": 11,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.45833334
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00028862847222222224,
+        "coverage": 1.0,
+        "mean": 0.3012499039522721,
+        "near_black": 0.0005891927083333334
+      },
+      "index": 12,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.5
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.000302734375,
+        "coverage": 1.0,
+        "mean": 0.30045194734326125,
+        "near_black": 0.0005978732638888889
+      },
+      "index": 13,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.5416667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0003005642361111111,
+        "coverage": 1.0,
+        "mean": 0.2996746377174411,
+        "near_black": 0.0005978732638888889
+      },
+      "index": 14,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.5833333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0003298611111111111,
+        "coverage": 1.0,
+        "mean": 0.29880260137182846,
+        "near_black": 0.0005479600694444444
+      },
+      "index": 15,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.625
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00037543402777777776,
+        "coverage": 1.0,
+        "mean": 0.29799162825088693,
+        "near_black": 0.0005240885416666666
+      },
+      "index": 16,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.6666667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00040798611111111114,
+        "coverage": 1.0,
+        "mean": 0.2975398642940477,
+        "near_black": 0.0004177517361111111
+      },
+      "index": 17,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.7083333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0003862847222222222,
+        "coverage": 1.0,
+        "mean": 0.29678408015450286,
+        "near_black": 0.00018663194444444445
+      },
+      "index": 18,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.75
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00035481770833333334,
+        "coverage": 1.0,
+        "mean": 0.29688366585285214,
+        "near_black": 0.000044487847222222224
+      },
+      "index": 19,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.7916667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.000380859375,
+        "coverage": 1.0,
+        "mean": 0.29723990652789434,
+        "near_black": 0.00001193576388888889
+      },
+      "index": 20,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.8333333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00035264756944444444,
+        "coverage": 1.0,
+        "mean": 0.2971577092267544,
+        "near_black": 0.000015190972222222222
+      },
+      "index": 21,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.875
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00035047743055555554,
+        "coverage": 1.0,
+        "mean": 0.2970160972084467,
+        "near_black": 1.0850694444444444e-6
+      },
+      "index": 22,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.9166667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00038953993055555557,
+        "coverage": 1.0,
+        "mean": 0.29782870704823755,
+        "near_black": 0.0
+      },
+      "index": 23,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 0.9583333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00040907118055555553,
+        "coverage": 1.0,
+        "mean": 0.2997796475377873,
+        "near_black": 0.0
+      },
+      "index": 24,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.0
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00040364583333333333,
+        "coverage": 1.0,
+        "mean": 0.2995755856047023,
+        "near_black": 0.0
+      },
+      "index": 25,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.0416666
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00038953993055555557,
+        "coverage": 1.0,
+        "mean": 0.29477639353812213,
+        "near_black": 0.000022786458333333334
+      },
+      "index": 26,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.0833334
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0003862847222222222,
+        "coverage": 1.0,
+        "mean": 0.29440779161487607,
+        "near_black": 0.00002604166666666667
+      },
+      "index": 27,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.125
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0003993055555555556,
+        "coverage": 1.0,
+        "mean": 0.29577670014247054,
+        "near_black": 0.000010850694444444445
+      },
+      "index": 28,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.1666666
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0004470486111111111,
+        "coverage": 1.0,
+        "mean": 0.29732238296515645,
+        "near_black": 0.0
+      },
+      "index": 29,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.2083334
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.000478515625,
+        "coverage": 1.0,
+        "mean": 0.2974328039432915,
+        "near_black": 0.0
+      },
+      "index": 30,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.25
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0005262586805555555,
+        "coverage": 1.0,
+        "mean": 0.2988097535913009,
+        "near_black": 0.0
+      },
+      "index": 31,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.2916666
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0005740017361111111,
+        "coverage": 1.0,
+        "mean": 0.3006250770898502,
+        "near_black": 0.0
+      },
+      "index": 32,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.3333334
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0006911892361111111,
+        "coverage": 1.0,
+        "mean": 0.30207319388216536,
+        "near_black": 0.0
+      },
+      "index": 33,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.375
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0007899305555555555,
+        "coverage": 1.0,
+        "mean": 0.30348388543971416,
+        "near_black": 0.0
+      },
+      "index": 34,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.4166666
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0008995225694444444,
+        "coverage": 1.0,
+        "mean": 0.3047491600749546,
+        "near_black": 0.0
+      },
+      "index": 35,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.4583334
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0009884982638888888,
+        "coverage": 1.0,
+        "mean": 0.30575929164494375,
+        "near_black": 0.0
+      },
+      "index": 36,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.5
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.001162109375,
+        "coverage": 1.0,
+        "mean": 0.30608577870086917,
+        "near_black": 4.340277777777778e-6
+      },
+      "index": 37,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.5416666
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0012944878472222223,
+        "coverage": 1.0,
+        "mean": 0.30608692266391263,
+        "near_black": 0.0
+      },
+      "index": 38,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.5833334
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0014322916666666666,
+        "coverage": 1.0,
+        "mean": 0.3058768538817521,
+        "near_black": 0.0
+      },
+      "index": 39,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.625
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0015223524305555557,
+        "coverage": 1.0,
+        "mean": 0.30629447099209606,
+        "near_black": 0.0
+      },
+      "index": 40,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.6666666
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0015256076388888888,
+        "coverage": 1.0,
+        "mean": 0.306635384082297,
+        "near_black": 0.0
+      },
+      "index": 41,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.7083334
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0014507378472222222,
+        "coverage": 1.0,
+        "mean": 0.3068417882321946,
+        "near_black": 0.0
+      },
+      "index": 42,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.75
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0014529079861111112,
+        "coverage": 1.0,
+        "mean": 0.3069664062433771,
+        "near_black": 0.0
+      },
+      "index": 43,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.7916666
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.001427951388888889,
+        "coverage": 1.0,
+        "mean": 0.3071116468325873,
+        "near_black": 0.0
+      },
+      "index": 44,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.8333334
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0013823784722222221,
+        "coverage": 1.0,
+        "mean": 0.3067951971698753,
+        "near_black": 0.0
+      },
+      "index": 45,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.875
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0013465711805555555,
+        "coverage": 1.0,
+        "mean": 0.306781597930866,
+        "near_black": 0.0
+      },
+      "index": 46,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.9166666
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00134765625,
+        "coverage": 1.0,
+        "mean": 0.3068224310304131,
+        "near_black": 0.0
+      },
+      "index": 47,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 1.9583334
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.001316189236111111,
+        "coverage": 1.0,
+        "mean": 0.3066888071498054,
+        "near_black": 0.0
+      },
+      "index": 48,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.0
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00125,
+        "coverage": 1.0,
+        "mean": 0.3063497805588405,
+        "near_black": 0.0
+      },
+      "index": 49,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.0416667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0012250434027777778,
+        "coverage": 1.0,
+        "mean": 0.30610309691253823,
+        "near_black": 0.0
+      },
+      "index": 50,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.0833333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0012055121527777778,
+        "coverage": 1.0,
+        "mean": 0.3056858943091531,
+        "near_black": 0.0
+      },
+      "index": 51,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.125
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0011924913194444444,
+        "coverage": 1.0,
+        "mean": 0.3053005216015827,
+        "near_black": 0.0
+      },
+      "index": 52,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.1666667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0011360677083333333,
+        "coverage": 1.0,
+        "mean": 0.3048820939881573,
+        "near_black": 0.0
+      },
+      "index": 53,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.2083333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0011024305555555555,
+        "coverage": 1.0,
+        "mean": 0.3044509752263421,
+        "near_black": 0.0
+      },
+      "index": 54,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.25
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0011165364583333333,
+        "coverage": 1.0,
+        "mean": 0.30410025818145836,
+        "near_black": 0.0
+      },
+      "index": 55,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.2916667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0011187065972222223,
+        "coverage": 1.0,
+        "mean": 0.3036301431480369,
+        "near_black": 0.0
+      },
+      "index": 56,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.3333333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00109375,
+        "coverage": 1.0,
+        "mean": 0.30332347488923966,
+        "near_black": 0.0
+      },
+      "index": 57,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.375
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010753038194444445,
+        "coverage": 1.0,
+        "mean": 0.3027782396711522,
+        "near_black": 0.0
+      },
+      "index": 58,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.4166667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010460069444444445,
+        "coverage": 1.0,
+        "mean": 0.30218116672772927,
+        "near_black": 0.0
+      },
+      "index": 59,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.4583333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010698784722222223,
+        "coverage": 1.0,
+        "mean": 0.3017562541127833,
+        "near_black": 0.0
+      },
+      "index": 60,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.5
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010340711805555557,
+        "coverage": 1.0,
+        "mean": 0.30135313398388164,
+        "near_black": 0.0
+      },
+      "index": 61,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.5416667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010264756944444444,
+        "coverage": 1.0,
+        "mean": 0.30088669424549436,
+        "near_black": 0.0
+      },
+      "index": 62,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.5833333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010069444444444444,
+        "coverage": 1.0,
+        "mean": 0.30047940454249955,
+        "near_black": 0.0
+      },
+      "index": 63,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.625
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010275607638888888,
+        "coverage": 1.0,
+        "mean": 0.29994640465588257,
+        "near_black": 0.0
+      },
+      "index": 64,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.6666667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010004340277777778,
+        "coverage": 1.0,
+        "mean": 0.299569258971828,
+        "near_black": 0.0
+      },
+      "index": 65,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.7083333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0009928385416666666,
+        "coverage": 1.0,
+        "mean": 0.2992210846171045,
+        "near_black": 0.0
+      },
+      "index": 66,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.75
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010243055555555556,
+        "coverage": 1.0,
+        "mean": 0.2989465918669943,
+        "near_black": 0.0
+      },
+      "index": 67,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.7916667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.000966796875,
+        "coverage": 1.0,
+        "mean": 0.2986184460381645,
+        "near_black": 0.0
+      },
+      "index": 68,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.8333333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010275607638888888,
+        "coverage": 1.0,
+        "mean": 0.2987242888130176,
+        "near_black": 0.0
+      },
+      "index": 69,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.875
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010069444444444444,
+        "coverage": 1.0,
+        "mean": 0.29885356309420114,
+        "near_black": 0.0
+      },
+      "index": 70,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.9166667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.001044921875,
+        "coverage": 1.0,
+        "mean": 0.29902799859979934,
+        "near_black": 0.0
+      },
+      "index": 71,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 2.9583333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010384114583333332,
+        "coverage": 1.0,
+        "mean": 0.2993175257913233,
+        "near_black": 0.0
+      },
+      "index": 72,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.0
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0010394965277777779,
+        "coverage": 1.0,
+        "mean": 0.2996446268672433,
+        "near_black": 0.0
+      },
+      "index": 73,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.0416667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0011002604166666667,
+        "coverage": 1.0,
+        "mean": 0.30019117753024255,
+        "near_black": 0.0
+      },
+      "index": 74,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.0833333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0011707899305555556,
+        "coverage": 1.0,
+        "mean": 0.3004561686086156,
+        "near_black": 0.0
+      },
+      "index": 75,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.125
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.001296657986111111,
+        "coverage": 1.0,
+        "mean": 0.30087557247823465,
+        "near_black": 0.0
+      },
+      "index": 76,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.1666667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.001369357638888889,
+        "coverage": 1.0,
+        "mean": 0.3014215485933619,
+        "near_black": 0.0
+      },
+      "index": 77,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.2083333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.001398654513888889,
+        "coverage": 1.0,
+        "mean": 0.30204536224414646,
+        "near_black": 0.0
+      },
+      "index": 78,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.25
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0015299479166666667,
+        "coverage": 1.0,
+        "mean": 0.3026377546779764,
+        "near_black": 0.0
+      },
+      "index": 79,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.2916667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0015766059027777777,
+        "coverage": 1.0,
+        "mean": 0.30325833433007066,
+        "near_black": 0.0
+      },
+      "index": 80,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.3333333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0016438802083333333,
+        "coverage": 1.0,
+        "mean": 0.30334883496639303,
+        "near_black": 0.0
+      },
+      "index": 81,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.375
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0015776909722222223,
+        "coverage": 1.0,
+        "mean": 0.3029624000712882,
+        "near_black": 0.0
+      },
+      "index": 82,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.4166667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0012717013888888888,
+        "coverage": 1.0,
+        "mean": 0.30345985693408634,
+        "near_black": 0.0
+      },
+      "index": 83,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.4583333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0009385850694444445,
+        "coverage": 1.0,
+        "mean": 0.3038358498963923,
+        "near_black": 0.0
+      },
+      "index": 84,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.5
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0007248263888888889,
+        "coverage": 1.0,
+        "mean": 0.3019455184537472,
+        "near_black": 0.0
+      },
+      "index": 85,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.5416667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0006022135416666667,
+        "coverage": 1.0,
+        "mean": 0.3000226463356095,
+        "near_black": 0.0
+      },
+      "index": 86,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.5833333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0005935329861111111,
+        "coverage": 1.0,
+        "mean": 0.29703964800867116,
+        "near_black": 0.0
+      },
+      "index": 87,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.625
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0004915364583333333,
+        "coverage": 1.0,
+        "mean": 0.29624779283943903,
+        "near_black": 0.000018446180555555556
+      },
+      "index": 88,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.6666667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00048719618055555555,
+        "coverage": 1.0,
+        "mean": 0.29416259380258536,
+        "near_black": 0.00007595486111111111
+      },
+      "index": 89,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.7083333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0005067274305555555,
+        "coverage": 1.0,
+        "mean": 0.2942306011240018,
+        "near_black": 0.000042317708333333335
+      },
+      "index": 90,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.75
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.000498046875,
+        "coverage": 1.0,
+        "mean": 0.3000192591837589,
+        "near_black": 0.0
+      },
+      "index": 91,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.7916667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0005284288194444444,
+        "coverage": 1.0,
+        "mean": 0.2978908824628803,
+        "near_black": 0.0
+      },
+      "index": 92,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.8333333
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.00048502604166666665,
+        "coverage": 1.0,
+        "mean": 0.29616703069103234,
+        "near_black": 0.000013020833333333334
+      },
+      "index": 93,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.875
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0004915364583333333,
+        "coverage": 1.0,
+        "mean": 0.29559388932798314,
+        "near_black": 5.4253472222222224e-6
+      },
+      "index": 94,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.9166667
+    },
+    {
+      "camera": "camera",
+      "depth_unit_m": 0.0053406577,
+      "discarded_medium_radiance": 0.0,
+      "dropped_light_samples": 0,
+      "dropped_path_samples": 0,
+      "exposure": {
+        "clipped": 0.0005164930555555555,
+        "coverage": 1.0,
+        "mean": 0.2957587670663948,
+        "near_black": 9.765625e-6
+      },
+      "index": 95,
+      "invalid_pixel_count": 0,
+      "invalid_pixels": {},
+      "terminated_medium_paths": 0,
+      "time": 3.9583333
+    }
+  ],
+  "object_ids": [
+    {
+      "gltf_node_index": 0,
+      "gltf_node_name": "Mount - inner light trap",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 1
+    },
+    {
+      "gltf_node_index": 1,
+      "gltf_node_name": "Mount lug",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 2
+    },
+    {
+      "gltf_node_index": 2,
+      "gltf_node_name": "Mount lug.001",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 3
+    },
+    {
+      "gltf_node_index": 3,
+      "gltf_node_name": "Mount lug.002",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 4
+    },
+    {
+      "gltf_node_index": 4,
+      "gltf_node_name": "Mount lug.003",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 5
+    },
+    {
+      "gltf_node_index": 5,
+      "gltf_node_name": "Mount lug.004",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 6
+    },
+    {
+      "gltf_node_index": 6,
+      "gltf_node_name": "Mount lug.005",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 7
+    },
+    {
+      "gltf_node_index": 7,
+      "gltf_node_name": "Rear bayonet - base",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 8
+    },
+    {
+      "gltf_node_index": 9,
+      "gltf_node_name": "Doublet carrier",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 9
+    },
+    {
+      "gltf_node_index": 10,
+      "gltf_node_name": "Rear glass",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 10
+    },
+    {
+      "gltf_node_index": 12,
+      "gltf_node_name": "Helicoid core",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 11
+    },
+    {
+      "gltf_node_index": 13,
+      "gltf_node_name": "Turned thread 00",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 12
+    },
+    {
+      "gltf_node_index": 14,
+      "gltf_node_name": "Turned thread 01",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 13
+    },
+    {
+      "gltf_node_index": 15,
+      "gltf_node_name": "Turned thread 02",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 14
+    },
+    {
+      "gltf_node_index": 16,
+      "gltf_node_name": "Turned thread 03",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 15
+    },
+    {
+      "gltf_node_index": 17,
+      "gltf_node_name": "Turned thread 04",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 16
+    },
+    {
+      "gltf_node_index": 18,
+      "gltf_node_name": "Turned thread 05",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 17
+    },
+    {
+      "gltf_node_index": 19,
+      "gltf_node_name": "Turned thread 06",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 18
+    },
+    {
+      "gltf_node_index": 21,
+      "gltf_node_name": "Diaphragm carrier",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 19
+    },
+    {
+      "gltf_node_index": 22,
+      "gltf_node_name": "Diaphragm retainer",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 20
+    },
+    {
+      "gltf_node_index": 23,
+      "gltf_node_name": "Iris leaf 01",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 21
+    },
+    {
+      "gltf_node_index": 24,
+      "gltf_node_name": "Iris leaf 02",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 22
+    },
+    {
+      "gltf_node_index": 25,
+      "gltf_node_name": "Iris leaf 03",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 23
+    },
+    {
+      "gltf_node_index": 26,
+      "gltf_node_name": "Iris leaf 04",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 24
+    },
+    {
+      "gltf_node_index": 27,
+      "gltf_node_name": "Iris leaf 05",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 25
+    },
+    {
+      "gltf_node_index": 28,
+      "gltf_node_name": "Iris leaf 06",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 26
+    },
+    {
+      "gltf_node_index": 29,
+      "gltf_node_name": "Iris leaf 07",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 27
+    },
+    {
+      "gltf_node_index": 30,
+      "gltf_node_name": "Iris leaf 08",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 28
+    },
+    {
+      "gltf_node_index": 31,
+      "gltf_node_name": "Iris leaf 09",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 29
+    },
+    {
+      "gltf_node_index": 33,
+      "gltf_node_name": "Cemented group bezel",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 30
+    },
+    {
+      "gltf_node_index": 34,
+      "gltf_node_name": "Positive crown glass",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 31
+    },
+    {
+      "gltf_node_index": 36,
+      "gltf_node_name": "Bright barrel edge",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 32
+    },
+    {
+      "gltf_node_index": 37,
+      "gltf_node_name": "Bright barrel edge.001",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 33
+    },
+    {
+      "gltf_node_index": 38,
+      "gltf_node_name": "Scalloped focus barrel",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 34
+    },
+    {
+      "gltf_node_index": 40,
+      "gltf_node_name": "Front brass hairline",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 35
+    },
+    {
+      "gltf_node_index": 41,
+      "gltf_node_name": "Front cell",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 36
+    },
+    {
+      "gltf_node_index": 42,
+      "gltf_node_name": "Large front glass",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 37
+    },
+    {
+      "gltf_node_index": 44,
+      "gltf_node_name": "Engraved face",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 38
+    },
+    {
+      "gltf_node_index": 45,
+      "gltf_node_name": "Front face chamfer",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 39
+    },
+    {
+      "gltf_node_index": 46,
+      "gltf_node_name": "Index 00",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 40
+    },
+    {
+      "gltf_node_index": 47,
+      "gltf_node_name": "Index 01",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 41
+    },
+    {
+      "gltf_node_index": 48,
+      "gltf_node_name": "Index 02",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 42
+    },
+    {
+      "gltf_node_index": 49,
+      "gltf_node_name": "Index 03",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 43
+    },
+    {
+      "gltf_node_index": 50,
+      "gltf_node_name": "Index 04",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 44
+    },
+    {
+      "gltf_node_index": 51,
+      "gltf_node_name": "Index 05",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 45
+    },
+    {
+      "gltf_node_index": 52,
+      "gltf_node_name": "Index 06",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 46
+    },
+    {
+      "gltf_node_index": 53,
+      "gltf_node_name": "Index 07",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 47
+    },
+    {
+      "gltf_node_index": 54,
+      "gltf_node_name": "Index 08",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 48
+    },
+    {
+      "gltf_node_index": 55,
+      "gltf_node_name": "Index 09",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 49
+    },
+    {
+      "gltf_node_index": 56,
+      "gltf_node_name": "Index 10",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 50
+    },
+    {
+      "gltf_node_index": 57,
+      "gltf_node_name": "Index 11",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 51
+    },
+    {
+      "gltf_node_index": 58,
+      "gltf_node_name": "Index 12",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 52
+    },
+    {
+      "gltf_node_index": 59,
+      "gltf_node_name": "Index 13",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 53
+    },
+    {
+      "gltf_node_index": 60,
+      "gltf_node_name": "Index 14",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 54
+    },
+    {
+      "gltf_node_index": 61,
+      "gltf_node_name": "Index 15",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 55
+    },
+    {
+      "gltf_node_index": 62,
+      "gltf_node_name": "Index 16",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 56
+    },
+    {
+      "gltf_node_index": 63,
+      "gltf_node_name": "Index 17",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 57
+    },
+    {
+      "gltf_node_index": 64,
+      "gltf_node_name": "Index 18",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 58
+    },
+    {
+      "gltf_node_index": 65,
+      "gltf_node_name": "Index 19",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 59
+    },
+    {
+      "gltf_node_index": 66,
+      "gltf_node_name": "Index 20",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 60
+    },
+    {
+      "gltf_node_index": 67,
+      "gltf_node_name": "Index 21",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 61
+    },
+    {
+      "gltf_node_index": 68,
+      "gltf_node_name": "Index 22",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 62
+    },
+    {
+      "gltf_node_index": 69,
+      "gltf_node_name": "Index 23",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 63
+    },
+    {
+      "gltf_node_index": 70,
+      "gltf_node_name": "Index 24",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 64
+    },
+    {
+      "gltf_node_index": 71,
+      "gltf_node_name": "Index 25",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 65
+    },
+    {
+      "gltf_node_index": 72,
+      "gltf_node_name": "Index 26",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 66
+    },
+    {
+      "gltf_node_index": 73,
+      "gltf_node_name": "Index 27",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 67
+    },
+    {
+      "gltf_node_index": 74,
+      "gltf_node_name": "Index 28",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 68
+    },
+    {
+      "gltf_node_index": 75,
+      "gltf_node_name": "Index 29",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 69
+    },
+    {
+      "gltf_node_index": 76,
+      "gltf_node_name": "Index 30",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 70
+    },
+    {
+      "gltf_node_index": 77,
+      "gltf_node_name": "Index 31",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 71
+    },
+    {
+      "gltf_node_index": 78,
+      "gltf_node_name": "Index 32",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 72
+    },
+    {
+      "gltf_node_index": 79,
+      "gltf_node_name": "Index 33",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 73
+    },
+    {
+      "gltf_node_index": 80,
+      "gltf_node_name": "Index 34",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 74
+    },
+    {
+      "gltf_node_index": 81,
+      "gltf_node_name": "Index 35",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 75
+    },
+    {
+      "gltf_node_index": 82,
+      "gltf_node_name": "Index 36",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 76
+    },
+    {
+      "gltf_node_index": 83,
+      "gltf_node_name": "Index 37",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 77
+    },
+    {
+      "gltf_node_index": 84,
+      "gltf_node_name": "Index 38",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 78
+    },
+    {
+      "gltf_node_index": 85,
+      "gltf_node_name": "Index 39",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 79
+    },
+    {
+      "gltf_node_index": 86,
+      "gltf_node_name": "Index 40",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 80
+    },
+    {
+      "gltf_node_index": 87,
+      "gltf_node_name": "Index 41",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 81
+    },
+    {
+      "gltf_node_index": 88,
+      "gltf_node_name": "Index 42",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 82
+    },
+    {
+      "gltf_node_index": 89,
+      "gltf_node_name": "Index 43",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 83
+    },
+    {
+      "gltf_node_index": 90,
+      "gltf_node_name": "Index 44",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 84
+    },
+    {
+      "gltf_node_index": 91,
+      "gltf_node_name": "Index 45",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 85
+    },
+    {
+      "gltf_node_index": 92,
+      "gltf_node_name": "Index 46",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 86
+    },
+    {
+      "gltf_node_index": 93,
+      "gltf_node_name": "Index 47",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 87
+    },
+    {
+      "gltf_node_index": 94,
+      "gltf_node_name": "Index 48",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 88
+    },
+    {
+      "gltf_node_index": 95,
+      "gltf_node_name": "Index 49",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 89
+    },
+    {
+      "gltf_node_index": 96,
+      "gltf_node_name": "Index 50",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 90
+    },
+    {
+      "gltf_node_index": 97,
+      "gltf_node_name": "Index 51",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 91
+    },
+    {
+      "gltf_node_index": 98,
+      "gltf_node_name": "Index 52",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 92
+    },
+    {
+      "gltf_node_index": 99,
+      "gltf_node_name": "Index 53",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 93
+    },
+    {
+      "gltf_node_index": 100,
+      "gltf_node_name": "Index 54",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 94
+    },
+    {
+      "gltf_node_index": 101,
+      "gltf_node_name": "Index 55",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 95
+    },
+    {
+      "gltf_node_index": 102,
+      "gltf_node_name": "Index 56",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 96
+    },
+    {
+      "gltf_node_index": 103,
+      "gltf_node_name": "Index 57",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 97
+    },
+    {
+      "gltf_node_index": 104,
+      "gltf_node_name": "Index 58",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 98
+    },
+    {
+      "gltf_node_index": 105,
+      "gltf_node_name": "Index 59",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 99
+    },
+    {
+      "gltf_node_index": 106,
+      "gltf_node_name": "Index 60",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 100
+    },
+    {
+      "gltf_node_index": 107,
+      "gltf_node_name": "Index 61",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 101
+    },
+    {
+      "gltf_node_index": 108,
+      "gltf_node_name": "Index 62",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 102
+    },
+    {
+      "gltf_node_index": 109,
+      "gltf_node_name": "Index 63",
+      "name": "model",
+      "node_index": 0,
+      "pass_index": 103
+    },
+    {
+      "name": "ground",
+      "node_index": 1,
+      "pass_index": 104
+    }
+  ],
+  "output_display": "sRGB",
+  "profile": {
+    "level": 1,
+    "name": "std/final",
+    "version": 4
+  },
+  "render_settings": {
+    "adaptive": false,
+    "denoise": true,
+    "frames": 96,
+    "profile": {
+      "level": 1,
+      "name": "std/final",
+      "version": 4
+    },
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 8
+  },
+  "settings": {
+    "denoiser": {},
+    "fast_gi": {
+      "method": "ray"
+    },
+    "integrator": "raster",
+    "previs": false,
+    "probes": null,
+    "reconstruct": false,
+    "reflections": "ray",
+    "refraction": "ray",
+    "samples": 8,
+    "seed": 0,
+    "shadow_method": "ray",
+    "subsurface_method": null
+  },
+  "version": 3,
+  "warnings": []
+}

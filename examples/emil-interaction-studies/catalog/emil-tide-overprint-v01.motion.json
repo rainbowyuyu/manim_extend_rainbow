@@ -1,0 +1,19 @@
+{
+  "id": "emil-tide-overprint-v01",
+  "name": "潮汐套印 · 按住才落墨",
+  "category": "story",
+  "subcategory": "长按确认与结果揭示",
+  "tags": ["Emil Kowalski", "gestures", "长按确认", "提前松手", "套色版画", "进度反馈", "因果"],
+  "description": "第一次按住 0.62 秒就松手，压力回落。第二次按够 1.20 秒，滚压从纸张上方向下铺开，胭脂色太阳、倒影和前景油墨出现在青版上。",
+  "usage": "适合把确认动作接到有分量的结果。按住时显示真实经过的时间，让短按可取消，并使一次成功触发只产生一次结果。",
+  "duration": 7,
+  "review_status": "pending",
+  "preview": "D:/python_project/manim_extend_rainbow/examples/emil-interaction-studies/out/press.mp4",
+  "poster": "D:/python_project/manim_extend_rainbow/examples/emil-interaction-studies/out/press.png",
+  "source_dir": "D:/python_project/manim_extend_rainbow/examples/emil-interaction-studies/source",
+  "source_media": ["assets/relief.webp", "assets/as08-14-2383.jpg", "assets/as11-40-5903.jpg", "assets/as17-148-22727.jpg"],
+  "code": "motion.js",
+  "review": "Ego Lite 实操确认短按后进度归零、长按只印一次、重新装纸，以及键盘按住、Esc 取消和 R 重置。MP4 为 1280 × 720、60 fps，420 帧全部解码，已查看上色前后画面。",
+  "notes": "导出后打开 source/index.html#press。motion.js 中的 HOLD 控制所需时长，改动后同步调整演示指针停留时间。print.js 生成两个可独立替换的印版。",
+  "provenance": "本项目原创潮汐双版版画和交互演示。参考 emilkowalski/skills 的按住确认与动画反馈；固定版本、MIT 许可和播放器的 Lucide 图标许可见源包 README.md。"
+}
