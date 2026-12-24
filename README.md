@@ -325,7 +325,8 @@ Contains class `CodeStep`
 Stepwise code writing, inheriting from :class:`~.Code`,  
 - Tracks how many lines have already been revealed,  
 - Use :method:`write_code` to write the next `lines`; with `is_auto_runtime=True`, duration scales with character count,  
-- Useful when walking through pseudocode in sync with narration.
+- Advanced: :method:`prepare`, :method:`highlight_lines` / :method:`focus_lines`, :method:`step` / :method:`play_script`, :method:`show_note`,  
+- Useful when walking through real algorithm code in sync with narration / map animation.
 
 Usage example:
 
@@ -339,11 +340,16 @@ class CodeShow(Scene):
             code_string="a = 1\nb = 2\nprint(a + b)",
             language="python",
         )
-        self.add(c1)
-        for i in range(len(c1[2])):
-            c1.write_code(self, 1, is_auto_runtime=True)
-            self.wait(0.3)
+        c1.prepare(self)
+        c1.play_script(self, [
+            (1, "assign a"),
+            (1, "assign b"),
+            {"lines": 1, "note": "print", "color": YELLOW},
+        ])
 ```
+
+Full CS2 demos: `video_project/cs2_c4/manim/algo_code.py`
+(`BFSCodeDemoScene` / `AStarCodeDemoScene` / `PrebakeLookupCodeDemoScene`).
 
 ---
 
@@ -819,6 +825,7 @@ CS2 C4 shockwave production scenes. Each file is one or more independently rende
 | [titles.py](video_project/cs2_c4/manim/titles.py) | TOC + chapter title cards |
 | [shockwave.py](video_project/cs2_c4/manim/shockwave.py) | Shockwave algorithm + 3D contrast |
 | [pathfinding.py](video_project/cs2_c4/manim/pathfinding.py) | Pathfinding / distance fields |
+| [algo_code.py](video_project/cs2_c4/manim/algo_code.py) | BFS / A* / O(1) lookup **code walkthrough** |
 | [prebake.py](video_project/cs2_c4/manim/prebake.py) | Prebake algorithm |
 | [damage_field_3d.py](video_project/cs2_c4/manim/damage_field_3d.py) | 3D damage hill |
 | [mirage.py](video_project/cs2_c4/manim/mirage.py) | Mirage multi-shot scenes |
@@ -829,6 +836,9 @@ Usage example:
 python -m manim -qh video_project/cs2_c4/manim/titles.py ContentsPageScene
 python -m manim -qh video_project/cs2_c4/manim/shockwave.py ShockwaveAlgorithmScene
 python -m manim -qh video_project/cs2_c4/manim/pathfinding.py PathfindingAlgorithmsScene
+python -m manim -qh video_project/cs2_c4/manim/algo_code.py BFSCodeDemoScene
+python -m manim -qh video_project/cs2_c4/manim/algo_code.py AStarCodeDemoScene
+python -m manim -qh video_project/cs2_c4/manim/algo_code.py PrebakeLookupCodeDemoScene
 python -m manim -qh video_project/cs2_c4/manim/prebake.py PrebakeAlgorithmScene
 python -m manim -qh video_project/cs2_c4/manim/mirage.py MirageShockwaveScene
 python -m manim -qh --disable_caching video_project/cs2_c4/manim/damage_field_3d.py ExplosionDamageField3D

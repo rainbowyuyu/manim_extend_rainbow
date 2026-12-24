@@ -324,7 +324,9 @@ class PictureShow(ThreeDScene):
 可分步写出的代码块， 继承于 :class:`~.Code` ，
 - 在 Manim `Code` 之上记录已写出的行数，便于逐步揭示
 - 使用 :method:`write_code` 按行写出；`is_auto_runtime=True` 时按字符量自动估算时长
-- 适合讲解伪代码、算法步骤时与旁白同步推进
+- 进阶：:method:`prepare` 隐行入场、:method:`highlight_lines` / :method:`focus_lines` 讲解高亮、
+  :method:`step` / :method:`play_script` 写出+旁注脚本、:method:`show_note` 底部批注
+- 适合讲解伪代码、算法步骤时与旁白 / 地图动画同步推进
 
 使用示例：
 
@@ -338,11 +340,16 @@ class CodeShow(Scene):
             code_string="a = 1\nb = 2\nprint(a + b)",
             language="python",
         )
-        self.add(c1)
-        for i in range(len(c1[2])):
-            c1.write_code(self, 1, is_auto_runtime=True)
-            self.wait(0.3)
+        c1.prepare(self)
+        c1.play_script(self, [
+            (1, "赋值 a"),
+            (1, "赋值 b"),
+            {"lines": 1, "note": "输出", "color": YELLOW},
+        ])
 ```
+
+CS2 成片中的完整用法见 `video_project/cs2_c4/manim/algo_code.py`
+（`BFSCodeDemoScene` / `AStarCodeDemoScene` / `PrebakeLookupCodeDemoScene`）。
 
 ---
 
@@ -815,6 +822,7 @@ CS2 C4 冲击波成片脚本。每个文件对应一条或一组可独立渲染�
 | [titles.py](video_project/cs2_c4/manim/titles.py) | 目录 TOC + 章节标题卡 |
 | [shockwave.py](video_project/cs2_c4/manim/shockwave.py) | 冲击波算法 + 三维对比 |
 | [pathfinding.py](video_project/cs2_c4/manim/pathfinding.py) | 搜索 / 距离场算法 |
+| [algo_code.py](video_project/cs2_c4/manim/algo_code.py) | BFS / A* / O(1) 查表 **代码步进** |
 | [prebake.py](video_project/cs2_c4/manim/prebake.py) | 预烘焙算法 |
 | [damage_field_3d.py](video_project/cs2_c4/manim/damage_field_3d.py) | 三维伤害丘 |
 | [mirage.py](video_project/cs2_c4/manim/mirage.py) | Mirage 冲击波多镜 |
@@ -825,6 +833,9 @@ CS2 C4 冲击波成片脚本。每个文件对应一条或一组可独立渲染�
 python -m manim -qh video_project/cs2_c4/manim/titles.py ContentsPageScene
 python -m manim -qh video_project/cs2_c4/manim/shockwave.py ShockwaveAlgorithmScene
 python -m manim -qh video_project/cs2_c4/manim/pathfinding.py PathfindingAlgorithmsScene
+python -m manim -qh video_project/cs2_c4/manim/algo_code.py BFSCodeDemoScene
+python -m manim -qh video_project/cs2_c4/manim/algo_code.py AStarCodeDemoScene
+python -m manim -qh video_project/cs2_c4/manim/algo_code.py PrebakeLookupCodeDemoScene
 python -m manim -qh video_project/cs2_c4/manim/prebake.py PrebakeAlgorithmScene
 python -m manim -qh video_project/cs2_c4/manim/mirage.py MirageShockwaveScene
 python -m manim -qh --disable_caching video_project/cs2_c4/manim/damage_field_3d.py ExplosionDamageField3D
